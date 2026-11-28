@@ -35,11 +35,34 @@ export function electricBake(fixtures){
  a[(y*e.z+z)*e.x+x]=Math.round(255*clamp(light));
  }return a;
 }
-// Elapsed seconds, not frames. Storm is opt-in. One broad pulse per >=22 s,
-// never a repeated strobe or full-screen white overlay.
-export function skyState(seconds,mode='day',gentle=false){
- const t=Math.max(0,seconds),cycle=wrap(t,150),phase=mode==='cycle'?smooth(35,105,cycle)*(1-smooth(130,150,cycle)):mode==='twilight'?.84:mode==='storm'?.92:.12;
- const storm=mode==='storm',strike=Math.floor(t/32),s=wrap(t,32),onset=strike===0?15:9+((Math.imul(strike,2654435761)>>>0)%800)/100,flash=storm?smooth(onset,onset+.22,s)*(1-smooth(onset+.42,onset+1.65,s)):0;
- return {phase,sun:2.05*(1-.94*phase),ambient:1.62*(1-.69*phase),electric:phase>.64?1:0,depth:storm?13.2:5.8+6*phase+2.2*Math.sin(t*.025),drift:[wrap(t*.21,64),wrap(t*.31,96)],flash:flash*(gentle?.18:1),thunder:storm&&s>=onset+2.7&&s<onset+3.2,strike,storm};
+// Two independent clocks: mode time for dramaturgy, continuous world time
+// for the cloud translation. Natural weather includes a storm at late dusk.
+export function skyState(seconds,mode='cycle',gentle=false,worldSeconds=seconds){
+ const t=Math.max(0,seconds),w=Math.max(0,worldSeconds),cycle=wrap(t,150);
+ const phase=mode==='cycle'?smooth(35,105,cycle)*(1-smooth(130,150,cycle)):mode==='twilight'?.84:mode==='storm'?.92:.12;
+ const storm=mode==='storm'||(mode==='cycle'&&cycle>=82&&cycle<130);
+ let elapsed=-Infinity,strike=-1,nextStrike=null;
+ if(mode==='storm'){
+   const n=Math.floor(t/32),s=wrap(t,32),onset=n===0?5:9+((Math.imul(n,2654435761)>>>0)%800)/100;
+   elapsed=s-onset;strike=n;nextStrike=elapsed<0?-elapsed:32-s+9+((Math.imul(n+1,2654435761)>>>0)%800)/100;
+ }else if(mode==='cycle'){
+   const n=Math.floor(t/150),second=cycle>=115;
+   elapsed=cycle-(second?115:91);strike=2*n+(second?1:0);
+   nextStrike=cycle<91?91-cycle:cycle<115?115-cycle:241-cycle;
+ }
+ const pulse=storm?smooth(0,.22,elapsed)*(1-smooth(.42,1.95,elapsed)):0;
+ const flash=pulse*(gentle?.18:1);
+ return {phase,sun:2.05*(1-.94*phase),ambient:1.62*(1-.69*phase),electric:phase>.64?1:0,
+ depth:storm?13.2:8.4+4*phase+1.5*Math.sin(w*.025),
+ drift:[wrap(w*.68,64),wrap(w*.46,96)],flash,pulse,
+ thunder:storm&&elapsed>=2.7&&elapsed<4.2,strike,storm,nextStrike};
+}
+// CPU sampling for diagnostics. Matches the shader's periodic bilinear atlas lookup.
+export function cloudTransmission(bake,x,z,depth,drift=[0,0]){
+ const u=wrap((x+drift[0])/CLOUD.periodX,1)*64-.5,v=wrap((z+drift[1])/CLOUD.periodZ,1)*64-.5;
+ const ix=Math.floor(u),iz=Math.floor(v),fx=u-ix,fz=v-iz,k=clamp(depth,0,15),lo=Math.floor(k);
+ const at=(l,i,j)=>bake.atlas[(Math.floor(l/4)*66+j+1)*264+(l%4)*66+i+1]/255;
+ const plane=l=>(1-fz)*((1-fx)*at(l,ix,iz)+fx*at(l,ix+1,iz))+fz*((1-fx)*at(l,ix,iz+1)+fx*at(l,ix+1,iz+1));
+ return plane(lo)*(1-(k-lo))+plane(Math.min(15,lo+1))*(k-lo);
 }
 export function budget(){return CLOUD.x*CLOUD.z*CLOUD.y+(CLOUD.x+2)*(CLOUD.z+2)*CLOUD.layers+ELECTRIC.x*ELECTRIC.z*ELECTRIC.y}
