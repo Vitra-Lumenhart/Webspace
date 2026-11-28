@@ -574,3 +574,14 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Deferred:** physical stairs and cells, GLB export, motion/collision, visual approval. [Specification](worlds/katkit-kilmainham/R015_CHIAROSCURO.md).
 <!-- /WEBSPACE-LEDGER -->
+
+
+<!-- WEBSPACE-LEDGER id="KIL-R016-SKY" date="2026-11-28" -->
+### 2026-11-28 · KIL-R016-SKY — Living Sky
+
+**Changed:** Ordinary day cycle now includes storms; visible moving sky aperture shares existing cloud atlas; explicit preview and diagnostics. User-approved dialogue and hoist preserved.
+
+**Checked:** 65,581 numerical assertions via JS adapter; no new field texture allocation. Browser rendering, shader and audio unverified.
+
+**Deferred:** Physical traversal, GLB export, cinematic and performance acceptance. [Review](worlds/katkit-kilmainham/R016_LIVING_SKY.md).
+<!-- /WEBSPACE-LEDGER -->
