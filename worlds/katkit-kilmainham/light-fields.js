@@ -34,12 +34,6 @@ export function mountLightFields({scene,renderer,sun,ambient,fixtures,lamps,lamp
  function setDirection(storm){if(storm===stormDirection)return;stormDirection=storm;if(storm)sun.position.set(-13,37,-17);else sun.position.copy(ordinarySun);
  uniforms.fSunDir.value.copy(sun.position).sub(sun.target.position).normalize();renderer.shadowMap.needsUpdate=true;rebuildRays();}
  rebuildRays();
- // A distant branching discharge above the glass; never a fullscreen flash.
- const boltPoints=[];let x=-3,z=-19,y=25;
- for(let i=0;i<18;i++){const X=x+.32*Math.sin(i*2.3),Z=z+1.7,Y=y+.32*Math.sin(i*3.1);boltPoints.push(x,y,z,X,Y,Z);if(i===5||i===11)boltPoints.push(X,Y,Z,X+2.1,Y-.7,Z+2.8);x=X;y=Y;z=Z;}
- const boltGeo=new THREE.BufferGeometry();boltGeo.setAttribute('position',new THREE.Float32BufferAttribute(boltPoints,3));
- const boltMat=new THREE.LineBasicMaterial({color:0xc8dcff,transparent:true,opacity:0,depthWrite:false,blending:THREE.AdditiveBlending});
- const bolt=new THREE.LineSegments(boltGeo,boltMat);bolt.name='Distant storm discharge';bolt.visible=false;scene.add(bolt);
  const baseSky=scene.background.clone();const duskSky=new THREE.Color(0x414b59),flashSky=new THREE.Color(0x9caccc);let disabled=false;
  const done=new WeakSet();let mode=params.get('sky')||'cycle',start=null,worldStart=null,nowState=null,lastThunder=-1,seenStrikes=0,lastFlash=false,audio=null,noise=null;
  if(!['day','cycle','twilight','storm'].includes(mode))mode='cycle';
@@ -130,7 +124,7 @@ export function mountLightFields({scene,renderer,sun,ambient,fixtures,lamps,lamp
  let lastScan=-10;
  function setActorShadows(enabled){if(enabled===shadowActors)return;shadowActors=enabled;for(const root of getActors())root.traverse(o=>{if(o.isMesh&&!o.userData.noStrikeShadow)o.castShadow=enabled;});renderer.shadowMap.needsUpdate=true;}
  function update(now){if(disabled)return;if(start===null)start=now;if(worldStart===null)worldStart=now;const t=(now-start)/1000,w=(now-worldStart)/1000;nowState=skyState(t,mode,check.checked,w);
- const s=nowState;setDirection(s.storm);scene.background.copy(baseSky).lerp(duskSky,s.phase).lerp(flashSky,s.flash*.55);bolt.visible=false;boltMat.opacity=0;rays.visible=rayCheck.checked;rayUniforms.fRayGain.value=.008*s.sun+.025*s.flash;uniforms.fDepth.value=s.depth;uniforms.fDrift.value.set(...s.drift);uniforms.fOn.value=s.electric;uniforms.fFlash.value=s.flash;uniforms.fPhase.value=s.phase;
+ const s=nowState;setDirection(s.storm);scene.background.copy(baseSky).lerp(duskSky,s.phase).lerp(flashSky,s.flash*.55);rays.visible=rayCheck.checked;rayUniforms.fRayGain.value=.008*s.sun+.025*s.flash;uniforms.fDepth.value=s.depth;uniforms.fDrift.value.set(...s.drift);uniforms.fOn.value=s.electric;uniforms.fFlash.value=s.flash;uniforms.fPhase.value=s.phase;
  // Cold reflected light preserves the iron silhouette during darkness.
  sun.color.copy(ordinaryColor).lerp(flashColor,s.storm?.60+s.flash*.40:0);
  ambient.color.copy(ordinaryAmbient).lerp(nightColor,s.phase*.65);
@@ -140,8 +134,8 @@ export function mountLightFields({scene,renderer,sun,ambient,fixtures,lamps,lamp
  setActorShadows(s.storm&&s.flash>.035);if(s.pulse>.03&&!lastFlash)seenStrikes++;lastFlash=s.pulse>.03;
  // The baked electric field replaces all legacy point-light loops.
  if(s.storm&&s.thunder&&lastThunder!==s.strike){lastThunder=s.strike;thunder();}
- if(t-lastScan>1){scan();lastScan=t;status.textContent=(s.electric?'Lamps on':'Lamps off')+' · '+Math.round(s.phase*100)+'% dusk · '+(s.storm?'Storm active':'Clouds drifting')+' · '+(s.nextStrike===null?'No scheduled strike':'Next strike ~'+Math.ceil(s.nextStrike)+'s')+' · '+seenStrikes+' seen by engine';}
+ if(t-lastScan>1){scan();lastScan=t;status.textContent=(s.electric?'Lamps on':'Lamps off')+' · '+Math.round(s.phase*100)+'% dusk · '+(s.storm?'Storm active':'Clouds drifting')+' · '+(s.nextStrike===null?'No scheduled strike':'Next strike ~'+Math.ceil(s.nextStrike)+'s')+' · '+seenStrikes+' strikes · Roof transmission '+Math.round(100*cloudTransmission(c,0,-4,s.depth,s.drift))+'%';}
  }
  for(const l of lamps)scene.remove(l);
- return {update,attach,disable(){if(disabled)return;disabled=true;rays.visible=false;bolt.visible=false;for(const o of skyMeshes)o.material=roofGlass;setActorShadows(false);setDirection(false);sun.color.copy(ordinaryColor);ambient.color.copy(ordinaryAmbient);scene.background.copy(baseSky);for(const l of lamps)scene.add(l);renderer.shadowMap.autoUpdate=true;},get mode(){return mode},get state(){return nowState},bytes:c.volume.byteLength+c.atlas.byteLength+atlas.byteLength+e.byteLength};
+ return {update,attach,disable(){if(disabled)return;disabled=true;rays.visible=false;for(const o of skyMeshes)o.material=roofGlass;setActorShadows(false);setDirection(false);sun.color.copy(ordinaryColor);ambient.color.copy(ordinaryAmbient);scene.background.copy(baseSky);for(const l of lamps)scene.add(l);renderer.shadowMap.autoUpdate=true;},get mode(){return mode},get state(){return nowState},bytes:c.volume.byteLength+c.atlas.byteLength+atlas.byteLength+e.byteLength};
 }
