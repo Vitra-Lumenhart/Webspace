@@ -62,5 +62,13 @@
     "study source and scene link",
     "all public room tags"
   ],
-  "scope": "Structural checks; no GPU/browser playtest"
+  "scope": "Structural checks; no GPU/browser playtest",
+  "interpretationLayers": 6,
+  "scriptSyntax": [
+    "cast script",
+    "cast overlay",
+    "dialogue script",
+    "3D module body (imports removed)"
+  ],
+  "dialogueRetest": 196
 }

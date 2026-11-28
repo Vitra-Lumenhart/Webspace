@@ -29,3 +29,5 @@ Backwards: preserves R0003 instruments and paused R0037. Forwards: [scripted tru
 ## GRG-R0005 — The House of Study (draft)
 
 Backwards: R0004 ec46068f57be198fcf9906566338afdc3ddfaa26. Forwards: [embodied cast and Torah study](cast-and-study.html), [asset and acting contract](HOUSE_OF_STUDY.md); original Rabbi replaces rejected guest. Existing level includes room-aware encounter overlay. Not yet: true world-scene placement, GPU/browser validation, clip retargeting or persistent actors. Invariants: no private data or shared/world changes. Evidence: 60 structural checks; [results](evidence/cast-study-tests.json). Prior state preserved in Git.
+
+R0005a: six optional traditional or close-reading layers with source links and open questions. Five distinct base forms are currently active; Cleric is retained as an unused reference asset, not assigned to the rabbi. Revised dialogue model retest and script syntax evidence recorded below.
