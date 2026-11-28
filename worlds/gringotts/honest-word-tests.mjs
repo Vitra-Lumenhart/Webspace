@@ -8,9 +8,9 @@ const DATA={
       "Willow Ufgood",
       "Independent sorcerer and customer"
     ],
-    "Cadfael": [
-      "Brother Cadfael",
-      "Guest herbalist; testimony, not adjudication"
+    "Rabbi": [
+      "Rabbi Ezra ben Natan",
+      "Independent rabbi; textual study and testimony, not adjudication"
     ],
     "Data": [
       "Data",
@@ -218,9 +218,9 @@ const DATA={
       2,
       "privacy",
       "The unchosen face",
-      "Cadfael",
+      "Rabbi",
       "turns a chair away from the counter",
-      "A private conversation does not become dishonest merely because it is private.",
+      "A creditor may have a claim and still be required to stand outside the borrower’s door. A private conversation is no deception.",
       "Hester",
       "Ask for privacy before deciding whether there is a bargain at all.",
       "The Merchant of Unchosen Faces protects commissions unless the patron invites disclosure.",
@@ -289,8 +289,8 @@ const DATA={
       "Registrar",
       "leaves an empty chair beside the book",
       "A merchant died before a refund arrived. The amount is not in dispute. The recipient is.",
-      "Cadfael",
-      "A receipt establishes a fact about payment. It may not establish the rightful heir.",
+      "Rabbi",
+      "A receipt establishes a fact about payment. Our study must distinguish a claim from a judgment about the rightful heir.",
       "The Court of Many Promises has independent adjudicators; a bank receipt is not universal jurisdiction.",
       [
         [
@@ -354,9 +354,9 @@ const DATA={
       4,
       "provenance",
       "The anonymous letter",
-      "Cadfael",
+      "Rabbi",
       "examines the outside of a letter",
-      "The writer alleges that a compass was stolen. I have seen the letter, not the theft.",
+      "The letter alleges a theft. The Torah warns against false reports; I have seen the letter, not the theft.",
       "Hester",
       "An allegation is not a verdict.",
       "The Court hears contradictory testimony; the Quiet Market values discretion.",
@@ -364,7 +364,7 @@ const DATA={
         [
           "offer",
           "Record the allegation as testimony.",
-          "Cadfael|report|unverified theft claim|testimony|demo record",
+          "Rabbi|report|unverified theft claim|testimony|demo record",
           "testimony",
           "Record the unverified allegation; no ruling or penalty."
         ],
@@ -490,9 +490,9 @@ const DATA={
       6,
       "memory",
       "The repair ticket",
-      "Cadfael",
+      "Rabbi",
       "turns over a public repair ticket",
-      "This mark tells me someone repaired it. It does not tell me who owns it now.",
+      "The Torah distinguishes entrusted property and responsibilities. This mark shows repair, not title.",
       "Willow",
       "Nor does it tell us what they meant to do with it.",
       "Mara dates repairs with brass stitches; biographies do not erase custody or consent.",

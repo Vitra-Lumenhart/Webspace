@@ -25,3 +25,7 @@ Backwards: preserves eight rooms, GRG-R0002 ledger and separate R0037 checkpoint
 ## GRG-R0004 — The Honest Word (draft)
 
 Backwards: preserves R0003 instruments and paused R0037. Forwards: [scripted trust experience](honest-word.html), [language contract](HONEST_WORD.md), 16 encounters / 48 choices. Not yet: spatial character integration, actual accounts, production language generation or live settlement. Invariant impact: only Gringotts files; no real data or cross-world authority. Evidence: 196 deterministic assertions [source](honest-word-tests.mjs), [results](evidence/honest-word-tests.json). Full predecessor: 0a5602bbd1bad4fa7a679f0fb53899ed7c190dac. Not a global release.
+
+## GRG-R0005 — The House of Study (draft)
+
+Backwards: R0004 ec46068f57be198fcf9906566338afdc3ddfaa26. Forwards: [embodied cast and Torah study](cast-and-study.html), [asset and acting contract](HOUSE_OF_STUDY.md); original Rabbi replaces rejected guest. Existing level includes room-aware encounter overlay. Not yet: true world-scene placement, GPU/browser validation, clip retargeting or persistent actors. Invariants: no private data or shared/world changes. Evidence: 60 structural checks; [results](evidence/cast-study-tests.json). Prior state preserved in Git.

@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'"><title>Gringotts · The Honest Word</title><style>
 :root{color-scheme:dark;color:#ecdfc2;background:#1a1d1c;font:16px/1.55 system-ui,sans-serif}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#514936,#1a1d1c 60%)}header,main,footer{max-width:1120px;margin:auto;padding:18px 22px}header{border-bottom:1px solid #927b4f}h1,h2,h3{font-family:Georgia,serif;font-weight:normal;margin:.3em 0}small{color:#c6ba9b}main{display:grid;grid-template-columns:minmax(220px,260px) 1fr;gap:24px}nav{display:flex;flex-direction:column;gap:5px}button,a{color:#f4e6bf}button{font:inherit;text-align:left;padding:9px 12px;background:#30332f;border:1px solid #85744e;border-radius:6px;cursor:pointer}button:hover,button[aria-current=true]{background:#514b36}button:disabled{opacity:.45;cursor:default}button:focus-visible,a:focus-visible{outline:3px solid #f1d891}article{background:#272a27;border:1px solid #88734d;padding:24px;border-radius:10px;min-width:0}.speech{padding:13px 0;border-bottom:1px solid #665c45}.speech b{color:#e9c880}.speech em{color:#c6ba9b;font-size:.85em}.speech p{font:1.14em/1.5 Georgia,serif;margin:.35em 0}.choices{display:grid;gap:8px;margin:18px 0}.terms{border-left:3px solid #c8a863;background:#191e1d;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.85em}details{margin-top:15px;border-top:1px solid #665c45;padding-top:9px}summary{cursor:pointer}.roomlabel{margin-top:10px;font-size:.8em;color:#cfb783}footer{font-size:.85em;border-top:1px solid #695d42}@media(max-width:700px){main{grid-template-columns:1fr}article{padding:16px}nav{max-height:245px;overflow:auto}}
-</style></head><body><header><small>GRG-R0004 · SCRIPTED TRUST LABORATORY · PROVISIONAL CONCEPT CAST</small><h1>The Honest Word</h1><p>A walk through eight rooms. Willow and Hester teach the art of a trustworthy bargain. All events are fictional, local and resettable; no real data, networking or account authority.</p><a href="anatomy-of-a-secret.html">Anatomy of a Secret instruments</a> · <a href="index.html">Return to Gringotts</a></header><main><nav id="nav" aria-label="Encounters"></nav><article id="scene" aria-labelledby="sceneTitle"></article></main><footer>Independent worlds may recognize their own agreements. No enrollment, points, punishment or persistent player profile. Guest characters are provisional crossover concepts, not licensed productions. <button id="reset">Reset demonstration</button></footer><script>
+</style></head><body><header><small>GRG-R0005 · SCRIPTED TRUST LABORATORY · PROVISIONAL CONCEPT CAST</small><h1>The Honest Word</h1><p>A walk through eight rooms. Willow and Hester teach the art of a trustworthy bargain. All events are fictional, local and resettable; no real data, networking or account authority.</p><a href="anatomy-of-a-secret.html">Anatomy of a Secret instruments</a> · <a href="index.html">Return to Gringotts</a></header><main><nav id="nav" aria-label="Encounters"></nav><article id="scene" aria-labelledby="sceneTitle"></article></main><footer>Independent worlds may recognize their own agreements. No enrollment, points, punishment or persistent player profile. Guest characters are provisional crossover concepts, not licensed productions. <button id="reset">Reset demonstration</button></footer><script>
 const DATA={
   "cast": {
     "Hester": [
@@ -11,9 +11,9 @@ const DATA={
       "Willow Ufgood",
       "Independent sorcerer and customer"
     ],
-    "Cadfael": [
-      "Brother Cadfael",
-      "Guest herbalist; testimony, not adjudication"
+    "Rabbi": [
+      "Rabbi Ezra ben Natan",
+      "Independent rabbi; textual study and testimony, not adjudication"
     ],
     "Data": [
       "Data",
@@ -221,9 +221,9 @@ const DATA={
       2,
       "privacy",
       "The unchosen face",
-      "Cadfael",
+      "Rabbi",
       "turns a chair away from the counter",
-      "A private conversation does not become dishonest merely because it is private.",
+      "A creditor may have a claim and still be required to stand outside the borrower’s door. A private conversation is no deception.",
       "Hester",
       "Ask for privacy before deciding whether there is a bargain at all.",
       "The Merchant of Unchosen Faces protects commissions unless the patron invites disclosure.",
@@ -292,8 +292,8 @@ const DATA={
       "Registrar",
       "leaves an empty chair beside the book",
       "A merchant died before a refund arrived. The amount is not in dispute. The recipient is.",
-      "Cadfael",
-      "A receipt establishes a fact about payment. It may not establish the rightful heir.",
+      "Rabbi",
+      "A receipt establishes a fact about payment. Our study must distinguish a claim from a judgment about the rightful heir.",
       "The Court of Many Promises has independent adjudicators; a bank receipt is not universal jurisdiction.",
       [
         [
@@ -357,9 +357,9 @@ const DATA={
       4,
       "provenance",
       "The anonymous letter",
-      "Cadfael",
+      "Rabbi",
       "examines the outside of a letter",
-      "The writer alleges that a compass was stolen. I have seen the letter, not the theft.",
+      "The letter alleges a theft. The Torah warns against false reports; I have seen the letter, not the theft.",
       "Hester",
       "An allegation is not a verdict.",
       "The Court hears contradictory testimony; the Quiet Market values discretion.",
@@ -367,7 +367,7 @@ const DATA={
         [
           "offer",
           "Record the allegation as testimony.",
-          "Cadfael|report|unverified theft claim|testimony|demo record",
+          "Rabbi|report|unverified theft claim|testimony|demo record",
           "testimony",
           "Record the unverified allegation; no ruling or penalty."
         ],
@@ -493,9 +493,9 @@ const DATA={
       6,
       "memory",
       "The repair ticket",
-      "Cadfael",
+      "Rabbi",
       "turns over a public repair ticket",
-      "This mark tells me someone repaired it. It does not tell me who owns it now.",
+      "The Torah distinguishes entrusted property and responsibilities. This mark shows repair, not title.",
       "Willow",
       "Nor does it tell us what they meant to do with it.",
       "Mara dates repairs with brass stitches; biographies do not erase custody or consent.",
@@ -637,5 +637,5 @@ const makeEngine=function makeEngine(scenes){
  return {initial,step,frame,effects,terms};
 };
 
-const M=makeEngine(DATA.scenes);let state=M.initial();const nav=document.getElementById("nav"),p=document.getElementById("scene");const E=(tag,t)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;return e};function action(type,more={},version=state.version){const r=M.step(state,{type,version,...more});if(r.ok){state=r.state;render();document.getElementById("sceneTitle").focus()}}function B(t,type,more={},disabled=false){const b=E("button",t),v=state.version;b.disabled=disabled;b.onclick=()=>action(type,more,v);return b}function line(person,gesture,words){const d=E("div");d.className="speech";d.append(E("b",DATA.cast[person][0]));if(gesture)d.append(E("em"," — "+gesture));d.append(E("p",words));return d}function render(){nav.replaceChildren();let last=-1;DATA.scenes.forEach((s,i)=>{if(s[0]!==last){last=s[0];const a=E("div",String(last+1).padStart(2,"0")+" · "+DATA.rooms[last]);a.className="roomlabel";nav.append(a)}const b=B(s[2],"open",{scene:i},state.phase==="terms");b.setAttribute("aria-current",state.scene===i?"true":"false");nav.append(b)});p.replaceChildren();if(state.scene===null){const h=E("h2","The door is open");h.id="sceneTitle";h.tabIndex=-1;p.append(h,E("p","Choose any conversation. You need not complete the route."));return}const s=DATA.scenes[state.scene];const h=E("h2",s[2]);h.id="sceneTitle";h.tabIndex=-1;p.append(E("small",DATA.rooms[s[0]]),h,line(s[3],s[4],s[5]),line(s[6],"",s[7]),E("p","Across the road: "+s[8]));const c=E("div");c.className="choices";p.append(c);if(state.phase==="invitation"){s[9].forEach((o,i)=>c.append(B(o[1],"choose",{choice:i})));c.append(B("Leave the conversation","leave"))}else if(state.phase==="terms"){const t=M.terms(state);const v=E("div");v.className="terms";v.append(E("p","Recipient: "+t.recipient),E("p","Request: "+t.proposition.predicate+" "+t.proposition.object),E("p","Purpose: "+t.purpose),E("p","Duration: "+t.duration),E("p","Consequence: "+t.consequence),E("p","Revocation: "+t.revocation),E("p","Alternative: "+t.alternative));c.append(E("h3","Terms before action"),v,B("Confirm this fictional action","confirm"),B("Decline without penalty","decline"),B("Leave","leave"))}else{const q=E("div",state.result||"Conversation closed.");q.className="terms";q.setAttribute("aria-live","polite");c.append(q,B("Speak again","open",{scene:state.scene}),B("Leave the conversation","leave"))}const d=E("details");d.append(E("summary","Inspect demonstration state and provenance"),E("pre",JSON.stringify({ledger:state.ledger,clock:state.clock,disclosures:state.disclosures,testimony:state.testimony,events:state.events},null,2)));p.append(d)}document.getElementById("reset").onclick=()=>{const v=state.version+1;state=M.initial();state.version=v;render()};render();
+const M=makeEngine(DATA.scenes);let state=M.initial();const nav=document.getElementById("nav"),p=document.getElementById("scene");const E=(tag,t)=>{const e=document.createElement(tag);if(t!==undefined)e.textContent=t;return e};function action(type,more={},version=state.version){const r=M.step(state,{type,version,...more});if(r.ok){state=r.state;render();document.getElementById("sceneTitle").focus()}}function B(t,type,more={},disabled=false){const b=E("button",t),v=state.version;b.disabled=disabled;b.onclick=()=>action(type,more,v);return b}function line(person,gesture,words){const d=E("div");d.className="speech";d.append(E("b",DATA.cast[person][0]));if(gesture)d.append(E("em"," — "+gesture));d.append(E("p",words));return d}function render(){nav.replaceChildren();let last=-1;DATA.scenes.forEach((s,i)=>{if(s[0]!==last){last=s[0];const a=E("div",String(last+1).padStart(2,"0")+" · "+DATA.rooms[last]);a.className="roomlabel";nav.append(a)}const b=B(s[2],"open",{scene:i},state.phase==="terms");b.setAttribute("aria-current",state.scene===i?"true":"false");nav.append(b)});p.replaceChildren();if(state.scene===null){const h=E("h2","The door is open");h.id="sceneTitle";h.tabIndex=-1;p.append(h,E("p","Choose any conversation. You need not complete the route."));return}const s=DATA.scenes[state.scene];const h=E("h2",s[2]);h.id="sceneTitle";h.tabIndex=-1;p.append(E("small",DATA.rooms[s[0]]),h,line(s[3],s[4],s[5]),line(s[6],"",s[7]),E("p","Across the road: "+s[8]));const c=E("div");c.className="choices";p.append(c);if(state.phase==="invitation"){s[9].forEach((o,i)=>c.append(B(o[1],"choose",{choice:i})));c.append(B("Leave the conversation","leave"))}else if(state.phase==="terms"){const t=M.terms(state);const v=E("div");v.className="terms";v.append(E("p","Recipient: "+t.recipient),E("p","Request: "+t.proposition.predicate+" "+t.proposition.object),E("p","Purpose: "+t.purpose),E("p","Duration: "+t.duration),E("p","Consequence: "+t.consequence),E("p","Revocation: "+t.revocation),E("p","Alternative: "+t.alternative));c.append(E("h3","Terms before action"),v,B("Confirm this fictional action","confirm"),B("Decline without penalty","decline"),B("Leave","leave"))}else{const q=E("div",state.result||"Conversation closed.");q.className="terms";q.setAttribute("aria-live","polite");c.append(q,B("Speak again","open",{scene:state.scene}),B("Leave the conversation","leave"))}const d=E("details");d.append(E("summary","Inspect demonstration state and provenance"),E("pre",JSON.stringify({ledger:state.ledger,clock:state.clock,disclosures:state.disclosures,testimony:state.testimony,events:state.events},null,2)));p.append(d)}document.getElementById("reset").onclick=()=>{const v=state.version+1;state=M.initial();state.version=v;render()};const publicRoom=new URLSearchParams(location.search).get("room");const roomIndex=["portico","atrium","tellers","exchange","post","calendar","vault","privacy"].indexOf(publicRoom);if(roomIndex>=0)action("open",{scene:roomIndex*2});else render();
 </script></body></html>

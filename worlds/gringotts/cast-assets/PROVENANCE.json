@@ -1,0 +1,15 @@
+{
+  "credit": "Kay Lousberg / KayKit, CC0 per existing Kilmainham R011 provenance; originals unmodified",
+  "sourceCommit": "e8f4a90b99a282fcc26bd7089ee103928f47aeeb",
+  "sourceDrive": "https://drive.google.com/drive/folders/1bMEoffH0xDQCK0cWQzN_2NJruoQtk8Bx",
+  "sourceLore": "https://docs.google.com/document/d/1c9spNcMDYJJeAFTqN8mkw2q-_Q-1UKy-w4rIGMeWtJs/edit",
+  "assets": {
+    "Rogue": "6f28b937ec57b06815240fbf4106c58e76a74c0c",
+    "Lorekeeper": "5d4f21fe9fa621011c2061011c45ede74aa7fd6b",
+    "Cleric": "f32f61eac2bb6ef1e6902f51459e1e2e30926aa5",
+    "Knight": "793ac234dcc0509222b073a314d2ab5f18551797",
+    "Paladin": "9c6189759277fc999136f3759eac0d0e1b65ced1",
+    "Rogue_Hooded": "7063f6cbca7fd2445c9b804a9f157c11c0e7b0f2"
+  },
+  "notes": "Runtime tint, normalized height, procedural props and authored bone deltas. No embedded clips, no separate animation pack retargeted, no likeness claims."
+}
