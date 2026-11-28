@@ -51,3 +51,7 @@ See [R014_LIGHT_FIELDS.md](R014_LIGHT_FIELDS.md). Implemented deeper roof lattic
 
 ## R015 — Chiaroscuro
 [R015 screenshot critique and technical changes](R015_CHIAROSCURO.md). More localized electric pools, cloud-driven glass, cold storm shadows, strike-cached actor silhouettes, restrained cast palette/pose, contact shades, roof spring shoes and compact HUD. 65,550 field assertions passed via JS adapter, five modules parsed; live WebGL and performance unverified. No lore or traversal changes.
+
+
+## R016 — Living Sky
+[Review and implementation](R016_LIVING_SKY.md). Preserve approved R015 dialogue presentation and animated hoist. Natural dusk storms and explicit 5-second preview, continuous cloud drift, luminous sky aperture, visible lightning and status diagnostics. 65,581 numerical assertions pass via JS adapter. Browser/GLSL, audio and performance pending.
