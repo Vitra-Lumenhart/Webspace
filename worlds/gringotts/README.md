@@ -35,3 +35,5 @@ R0005a: six optional traditional or close-reading layers with source links and o
 ## GRG-R0006 — Physical flagship (draft)
 
 Backwards: R0005a 4431f25d08b3c6b3ffa580e9d34c9a38d63ae953; [legacy bank](legacy.html) retained. Forwards: [new canonical entrance](index.html), [physical contract](FLAGSHIP.md), eight enclosed rooms and on-scene KayKit cast. Existing rear-throne Minecraft-style portal already targets the canonical entrance. Not yet: browser/GPU verification, actual portal playthrough, unrestricted walking, production accounting or hosting mirror. Invariants: no other world changes; public-only routing. Evidence: 39 model tests, [results](evidence/flagship-tests.json), [repeatable tests](flagship-tests.mjs).
+
+R0006a: 8 static portal/cast integration checks; named encounter for every physical cast member, with room lesson as an optional next action. No browser traversal claimed.

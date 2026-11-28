@@ -46,5 +46,16 @@
     "inline browser controller",
     "scene module body"
   ],
-  "scope": "Model tests and syntax only; browser/GPU and portal traversal not tested."
+  "scope": "39 model tests + 8 static integration checks; two script body syntax checks; no browser/GPU or live portal traversal.",
+  "integrationChecks": [
+    "fortress already has throne to rear to bank route",
+    "rear portal target unchanged",
+    "fortress loads existing portal runtime",
+    "return tag preserved",
+    "actor-specific meeting",
+    "new level no browser storage",
+    "previous page retained",
+    "study portal"
+  ],
+  "total": 47
 }

@@ -10,3 +10,6 @@ Enclosed bounding rectangle 68 m wide × 109 m long, not floor area. Eight canon
 - Underhall of Private Vaults: level -4 m, height 12 m, Registrar of Estates. Personal, estate and public custody have distinct architectural forms.
 - Silent Strongroom: level -8 m, height 11 m, Professor Venn. Three independent assemblies face an open book of institutional limits.
 Evidence: 39 deterministic route/ledger tests; two script syntax checks. Browser/GPU and actual portal playthrough remain outstanding. Main and R0037 checkpoint unchanged; root release ledger and mirror deferred.
+
+## R0006a — Portal and cast integration readback
+Eight static checks verified inherited rear-throne route, existing fortress runtime, return tag, public-only new level, retained legacy page, direct study entry and actor-specific meeting. Each physical character now opens an original named greeting and contextual gesture before the optional room lesson. Clicks are limited to the current room; no actual permission or transaction conveyed. Source verification is not a browser traversal. 39 model + 8 static checks; two script bodies parsed.
