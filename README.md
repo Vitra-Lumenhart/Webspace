@@ -585,3 +585,12 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Deferred:** Physical traversal, GLB export, cinematic and performance acceptance. [Review](worlds/katkit-kilmainham/R016_LIVING_SKY.md).
 <!-- /WEBSPACE-LEDGER -->
+
+
+<!-- WEBSPACE-LEDGER id="KIL-R017-SHADOW" date="2026-11-29" -->
+### 2026-11-29 · KIL-R017-SHADOW — Shadow Theatre & the Luminous Vault
+
+**Changed:** Code-facing lighting spec and renderer-independent reference math; analytically diagnose storm aperture miss, separate physical visibility from art-directed key, propose depth/parallax/halo and optional air scattering. 234 assertions via JS adapter; 2 MiB proposed R8 receiver atlas. Approved R016 gameplay remains unchanged.
+
+**Deferred:** Actual baking, GLSL integration, GPU/visual verification and deployment. No new runtime or narrative behavior. [Specification](worlds/katkit-kilmainham/R017_SHADOW_THEATRE.md).
+<!-- /WEBSPACE-LEDGER -->
