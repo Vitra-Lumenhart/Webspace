@@ -55,3 +55,7 @@ See [R014_LIGHT_FIELDS.md](R014_LIGHT_FIELDS.md). Implemented deeper roof lattic
 
 ## R016 — Living Sky
 [Review and implementation](R016_LIVING_SKY.md). Preserve approved R015 dialogue presentation and animated hoist. Natural dusk storms and explicit 5-second preview, continuous cloud drift, luminous sky aperture, visible lightning and status diagnostics. 65,581 numerical assertions pass via JS adapter. Browser/GLSL, audio and performance pending.
+
+
+## R017 — Shadow Theatre & the Luminous Vault (foundation only)
+[Code-facing specification](R017_SHADOW_THEATRE.md), [reference math](shadow-contract.mjs), and [tests](test-shadow-contract.mjs). R016 screenshot review: preserve the approved dialogue, animated hoist and visible storm; target hard stair/bar shadows and luminous skylight with parallax and scattering. Analytic roof exit confirms the old storm direction misses the aperture from the central stair. 234 assertions passed via JS import/assert adapter. No new rendering integration, atlas bake or Pages release; the existing R016 remains playable. Proposed one R8 2 MiB receiver atlas, shared cloud atlas and existing shadow map. Actual shader compilation, memory, performance and visual acceptance pending.
