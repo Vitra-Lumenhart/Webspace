@@ -381,7 +381,7 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Invariant impact:** Existing worlds untouched; base 5137a507cbb39bd29a78eb1e751c6e11ed99aec4 retained; no private data transfer or portal change.
 
-**Evidence:** [World](worlds/katkit-kilmainham/index.html), [README](worlds/katkit-kilmainham/README.md), [manual](worlds/katkit-kilmainham/TECH_MANUAL.html); 36 static graph and option assertions.
+**Evidence:** [World](worlds/kaykit-kilmainham/index.html), [README](worlds/kaykit-kilmainham/README.md), [manual](worlds/kaykit-kilmainham/TECH_MANUAL.html); 36 static graph and option assertions.
 <!-- /WEBSPACE-LEDGER -->
 
 
@@ -453,7 +453,7 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Invariant impact:** world-local state, shared renderer and other worlds unchanged. R010 preserved at a3c9a94df6210bcd05969a047f8623387a06358a.
 
-**Evidence:** [Choir engine](worlds/katkit-kilmainham/choir.mjs), [canon](worlds/katkit-kilmainham/choir-canon.json), [test](worlds/katkit-kilmainham/test-choir.mjs), [lore](worlds/katkit-kilmainham/LORE_R011.md).
+**Evidence:** [Choir engine](worlds/kaykit-kilmainham/choir.mjs), [canon](worlds/kaykit-kilmainham/choir-canon.json), [test](worlds/kaykit-kilmainham/test-choir.mjs), [lore](worlds/kaykit-kilmainham/LORE_R011.md).
 <!-- /WEBSPACE-LEDGER -->
 
 <!-- WEBSPACE-LEDGER id="R0030" date="2026-11-26" -->
@@ -467,7 +467,7 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Invariant impact:** World-local narrative and presentation only; no shared state edits.
 
-**Evidence:** [Asset register](worlds/katkit-kilmainham/characters/PROVENANCE.json), [embodiments](worlds/katkit-kilmainham/choir-embodiments.js), [engine](worlds/katkit-kilmainham/choir.mjs), [tests](worlds/katkit-kilmainham/test-choir.mjs). Direct deterministic replay and parent receipt checks passed.
+**Evidence:** [Asset register](worlds/kaykit-kilmainham/characters/PROVENANCE.json), [embodiments](worlds/kaykit-kilmainham/choir-embodiments.js), [engine](worlds/kaykit-kilmainham/choir.mjs), [tests](worlds/kaykit-kilmainham/test-choir.mjs). Direct deterministic replay and parent receipt checks passed.
 <!-- /WEBSPACE-LEDGER -->
 
 <!-- WEBSPACE-LEDGER id="R0031" date="2026-11-26" -->
@@ -481,7 +481,7 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Invariant impact:** Documentation only; no game or shared runtime edits. R011 prior head e8f4a90b99a282fcc26bd7089ee103928f47aeeb preserved.
 
-**Evidence:** [Director's commentary](worlds/katkit-kilmainham/DIRECTORS_COMMENTARY.md), [PR #24 discussion](https://github.com/Vitra-Lumenhart/Webspace/pull/24). Ten posted comments read back.
+**Evidence:** [Director's commentary](worlds/kaykit-kilmainham/DIRECTORS_COMMENTARY.md), [PR #24 discussion](https://github.com/Vitra-Lumenhart/Webspace/pull/24). Ten posted comments read back.
 <!-- /WEBSPACE-LEDGER -->
 
 <!-- WEBSPACE-LEDGER id="R0032" date="2026-11-26" -->
@@ -495,7 +495,7 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Invariant impact:** Documentation only; no gameplay or shared runtime changes. Prior head 452fd088b80865261cd7e86b81858a31e0c8897a preserved.
 
-**Evidence:** [Classical Cinema School](worlds/katkit-kilmainham/CLASSICAL_CINEMA_SCHOOL.md), [PR #24 discussion](https://github.com/Vitra-Lumenhart/Webspace/pull/24); twelve comments read back.
+**Evidence:** [Classical Cinema School](worlds/kaykit-kilmainham/CLASSICAL_CINEMA_SCHOOL.md), [PR #24 discussion](https://github.com/Vitra-Lumenhart/Webspace/pull/24); twelve comments read back.
 <!-- /WEBSPACE-LEDGER -->
 
 <!-- WEBSPACE-LEDGER id="R0033" date="2026-11-26" -->
@@ -509,7 +509,7 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Invariant impact:** Documentation only. Prior head eec0cafbece54e796429113201dd5dd04217a414 preserved.
 
-**Evidence:** [Classical Cinema School, Book II](worlds/katkit-kilmainham/CLASSICAL_CINEMA_SCHOOL_II.md), [PR #24](https://github.com/Vitra-Lumenhart/Webspace/pull/24).
+**Evidence:** [Classical Cinema School, Book II](worlds/kaykit-kilmainham/CLASSICAL_CINEMA_SCHOOL_II.md), [PR #24](https://github.com/Vitra-Lumenhart/Webspace/pull/24).
 <!-- /WEBSPACE-LEDGER -->
 
 
@@ -524,7 +524,7 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Invariant impact:** No existing runtime, root manifest, portal policy, R010a art, canonical lore, Drive or Pages mutation. Local cell crossings are not federation portals. No private state crosses public arrival tags. Preserve prior branch and source history.
 
-**Evidence:** [R012 scope](worlds/katkit-kilmainham/R012_SCOPE.md), [spatial contract](worlds/katkit-kilmainham/spatial-contract.mjs), [occurrence contract](worlds/katkit-kilmainham/occurrence-contract.mjs), paired test modules. Executed fetched JS with import/assert adapter: 593 spatial and 20 occurrence assertions, 548 proposed route samples; not Node CI or actual scene geometry tests.
+**Evidence:** [R012 scope](worlds/kaykit-kilmainham/R012_SCOPE.md), [spatial contract](worlds/kaykit-kilmainham/spatial-contract.mjs), [occurrence contract](worlds/kaykit-kilmainham/occurrence-contract.mjs), paired test modules. Executed fetched JS with import/assert adapter: 593 spatial and 20 occurrence assertions, 548 proposed route samples; not Node CI or actual scene geometry tests.
 <!-- /WEBSPACE-LEDGER -->
 
 
@@ -539,7 +539,7 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Invariant impact:** Existing four-node route and Choir remain; hoist is not a passenger elevator or portal. New simulation is local and separate. Restored R010a startup diagnostics, shader repair and safe mode. No main or Pages/Drive changes.
 
-**Evidence:** [Food hoist study](worlds/katkit-kilmainham/FOOD_HOIST.md), [state model](worlds/katkit-kilmainham/food-hoist.mjs), [view](worlds/katkit-kilmainham/food-hoist-view.js), [tests](worlds/katkit-kilmainham/test-food-hoist.mjs). 4,290 assertions executed in JS isolate with assert adapter, four completed rounds, 60 events; syntax and initialization order checks. Not a browser test.
+**Evidence:** [Food hoist study](worlds/kaykit-kilmainham/FOOD_HOIST.md), [state model](worlds/kaykit-kilmainham/food-hoist.mjs), [view](worlds/kaykit-kilmainham/food-hoist-view.js), [tests](worlds/kaykit-kilmainham/test-food-hoist.mjs). 4,290 assertions executed in JS isolate with assert adapter, four completed rounds, 60 events; syntax and initialization order checks. Not a browser test.
 <!-- /WEBSPACE-LEDGER -->
 
 
@@ -550,7 +550,7 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Checked:** 596 spatial assertions, 548 planned route points, 4290 hoist assertions; conservative headroom 2.59m at body edge plus margin. JavaScript parse. Not full collision or browser verification.
 
-**Deferred:** GLB export, visual comparison at full resolution, playable stair/cell, full-height screens and live deployment. No main/Pages/Drive changes. [Technical spec](worlds/katkit-kilmainham/R013_IRONWORK.md).
+**Deferred:** GLB export, visual comparison at full resolution, playable stair/cell, full-height screens and live deployment. No main/Pages/Drive changes. [Technical spec](worlds/kaykit-kilmainham/R013_IRONWORK.md).
 <!-- /WEBSPACE-LEDGER -->
 
 
@@ -561,7 +561,7 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Checked:** 65,550 numerical assertions via JS adapter; 11 modules parse. 352,896 bytes CPU field arrays, 148,096 bytes GPU texel payload, existing shadow target separate. Live WebGL, visual comparison, actual performance and audio unverified.
 
-**Deferred:** Actual browser acceptance, exported GLBs, upper gallery traversal, exact measured historical dimensions, full volumetric scattering and dynamic actor shadows. [Technical specification](worlds/katkit-kilmainham/R014_LIGHT_FIELDS.md).
+**Deferred:** Actual browser acceptance, exported GLBs, upper gallery traversal, exact measured historical dimensions, full volumetric scattering and dynamic actor shadows. [Technical specification](worlds/kaykit-kilmainham/R014_LIGHT_FIELDS.md).
 <!-- /WEBSPACE-LEDGER -->
 
 
@@ -572,7 +572,7 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Checked:** 65,550 field assertions via JS adapter, five modules parsed. Same lighting textures, one 2048² shadow allocation; shared contact decal. Actual shader, performance and rendering unverified.
 
-**Deferred:** physical stairs and cells, GLB export, motion/collision, visual approval. [Specification](worlds/katkit-kilmainham/R015_CHIAROSCURO.md).
+**Deferred:** physical stairs and cells, GLB export, motion/collision, visual approval. [Specification](worlds/kaykit-kilmainham/R015_CHIAROSCURO.md).
 <!-- /WEBSPACE-LEDGER -->
 
 
@@ -583,7 +583,7 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Checked:** 65,581 numerical assertions via JS adapter; no new field texture allocation. Browser rendering, shader and audio unverified.
 
-**Deferred:** Physical traversal, GLB export, cinematic and performance acceptance. [Review](worlds/katkit-kilmainham/R016_LIVING_SKY.md).
+**Deferred:** Physical traversal, GLB export, cinematic and performance acceptance. [Review](worlds/kaykit-kilmainham/R016_LIVING_SKY.md).
 <!-- /WEBSPACE-LEDGER -->
 
 
@@ -592,5 +592,13 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Changed:** Code-facing lighting spec and renderer-independent reference math; analytically diagnose storm aperture miss, separate physical visibility from art-directed key, propose depth/parallax/halo and optional air scattering. 234 assertions via JS adapter; 2 MiB proposed R8 receiver atlas. Approved R016 gameplay remains unchanged.
 
-**Deferred:** Actual baking, GLSL integration, GPU/visual verification and deployment. No new runtime or narrative behavior. [Specification](worlds/katkit-kilmainham/R017_SHADOW_THEATRE.md).
+**Deferred:** Actual baking, GLSL integration, GPU/visual verification and deployment. No new runtime or narrative behavior. [Specification](worlds/kaykit-kilmainham/R017_SHADOW_THEATRE.md).
 <!-- /WEBSPACE-LEDGER -->
+
+<!-- WEBSPACE-LEDGER id="KD-R001" date="2026-11-30" -->
+### 2026-11-30 · KD-R001 — The Three Witnesses
+**Backwards:** R016 runtime and R017 research promoted from misspelled directory; old R004 preserved in history; immutable parent 2dd2959749d897d5c1e90ba0c21b24cdd48d6e40.
+**Forwards:** Three photo-linked camera stations, API-controlled weather and frame captures, display metrics, CI evidence.
+**Not yet:** Browser run, pixel-level photo registration, absolute HDR probes, eye dynamics and Pages release.
+**Invariant impact:** Lab only; existing player mechanics unchanged. Canonical entry corrected.
+**Evidence:** [Specification](worlds/kaykit-kilmainham/DYNAMICS_R001.md), [manifest](worlds/kaykit-kilmainham/reference-manifest.json), [workflow](.github/workflows/test-kilmainham.yml).

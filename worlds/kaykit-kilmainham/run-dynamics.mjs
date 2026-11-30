@@ -1,0 +1,8 @@
+import {chromium} from 'playwright';import fs from 'node:fs/promises';import path from 'node:path';import assert from 'node:assert/strict';
+const root=process.env.KD_URL||'http://127.0.0.1:8000/worlds/kaykit-kilmainham/index.html?lab=1';
+const out=process.env.KD_OUT||'kd-results';await fs.mkdir(out,{recursive:true});
+const browser=await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+try{const page=await browser.newPage({viewport:{width:960,height:720},deviceScaleFactor:1});const errors=[];page.on('pageerror',e=>errors.push(String(e)));await page.goto(root,{waitUntil:'domcontentloaded'});await page.waitForFunction(()=>!!window.WebspaceLab,{timeout:120000});
+ const manifest=await page.evaluate(()=>WebspaceLab.describe());const rows=[];
+ for(const s of manifest.references){for(const weather of ['day','twilight','storm']){const frames=await page.evaluate(({id,weather})=>{const l=WebspaceLab;l.setCamera(id);l.setWeather(weather,true);let prev=0;return (weather==='storm'?[0,4.9,5,5.1,5.25,6,10,20]:[0,25]).map(t=>{l.step(t-prev);prev=t;return l.captureFrame()})},{id:s.id,weather});for(const f of frames){const name=s.id+'-'+weather+'-'+f.state.seconds;const png=Buffer.from(f.png.split(',')[1],'base64');assert.ok(png.length>1000);assert.ok(!f.state.shaderFallback,'shader fallback');assert.ok(f.metrics.mean>0.001,'black frame');await fs.writeFile(path.join(out,name+'.png'),png);delete f.png;rows.push(f);}}}
+ await fs.writeFile(path.join(out,'manifest.json'),JSON.stringify(manifest,null,2));await fs.writeFile(path.join(out,'metrics.json'),JSON.stringify({rows,errors},null,2));assert.equal(errors.length,0,errors.join('\n'));console.log(rows.length+' frames captured');}finally{await browser.close()}

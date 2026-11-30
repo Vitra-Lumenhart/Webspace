@@ -132,8 +132,8 @@
     {
       "id": "kaykit-kilmainham",
       "name": "KayKit Kilmainham",
-      "entry": "worlds/katkit-kilmainham/index.html",
-      "version": "R011 Choir of Consequences",
+      "entry": "worlds/kaykit-kilmainham/index.html",
+      "version": "R016 Living Sky + KD-R001 observatory",
       "status": "candidate narrative integration; hosted/browser verification pending",
       "engine": "R010 Three.js r160.1 + world-local Choir event ledger"
     }

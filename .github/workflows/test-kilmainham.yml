@@ -1,28 +1,39 @@
-name: Kilmainham playable WebGL2
+name: Kilmainham Dynamics observatory
 on:
+  push:
+    branches: [kilmainham-dynamics]
   pull_request:
     paths:
       - 'worlds/kaykit-kilmainham/**'
       - '.github/workflows/test-kilmainham.yml'
-  push:
-    branches: [main]
-    paths: ['worlds/kaykit-kilmainham/**']
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
-  playable:
+  observatory:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: |
-          node --check worlds/kaykit-kilmainham/game.mjs
-          node worlds/kaykit-kilmainham/test-layout.mjs
+          node --check worlds/kaykit-kilmainham/level.js
+          node worlds/kaykit-kilmainham/test-dynamics.mjs
+          node worlds/kaykit-kilmainham/test-light-field.mjs
+          node worlds/kaykit-kilmainham/test-shadow-contract.mjs
           npm install --no-save playwright@1.56.1
-          if command -v google-chrome >/dev/null; then echo "WEBSPACE_BROWSER_PATH=$(command -v google-chrome)" >> "$GITHUB_ENV"; else npx playwright install --with-deps chromium; fi
+          npx playwright install --with-deps chromium
       - run: |
           python3 -m http.server 8000 --bind 127.0.0.1 &
-          node worlds/kaykit-kilmainham/test-browser.mjs
+          node worlds/kaykit-kilmainham/run-dynamics.mjs
+      - name: Acquire original licensed photographs
+        if: always()
+        run: python3 worlds/kaykit-kilmainham/fetch-references.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kilmainham-dynamics-evidence
+          path: kd-results/
+          if-no-files-found: error

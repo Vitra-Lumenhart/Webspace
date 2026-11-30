@@ -9,6 +9,7 @@ import { FoodHoist, HOIST } from './food-hoist.mjs';
 import { mountFoodHoist } from './food-hoist-view.js';
 import { STAIR as STAIR_PROFILE } from './spatial-contract.mjs';
 import { mountLightFields } from './light-fields.js';
+import { mountLab } from './dynamics-lab.mjs';
 let fieldLight=null;const fieldFixtures=[],fallbackLamps=[];
 const hoist=new FoodHoist();let hoistView=null,hoistClock=0,hoistStarted=false;
 let choirCast=null;
@@ -329,7 +330,7 @@ try{
  await load();build();flushAssets();batchArchitecture();hoistView=mountFoodHoist(scene,{iron:steelBlue,dark:iron,wood});hoistView.update(hoist.inspect());for(const moving of [hoistView.tray,hoistView.hatch,hoistView.wheel])moving.traverse(o=>{if(o.isMesh)o.castShadow=false;});weatherScene(scene,weatherKinds);
  // Keep optional lighting independent of the base scene. A failure restores original lights.
  try{fieldLight=mountLightFields({scene,renderer,sun,ambient,fixtures:fieldFixtures,lamps:fallbackLamps,lampGlow,roofGlass,getActors:()=>choirCast?[...choirCast.objects.values()]:[]});}catch(e){console.warn('Light field fallback',e);}
- choir.advance(1,'gate','arrival of the witness');refresh();reportArt();renderer.setAnimationLoop(animate);
+ choir.advance(1,'gate','arrival of the witness');refresh();reportArt();if(new URLSearchParams(location.search).get('lab')==='1'){window.WebspaceLab=mountLab({camera,renderer,scene,fieldLight,review,shaderFallback:()=>shaderFallback});}else renderer.setAnimationLoop(animate);
  window.KilmainhamChoir={get state(){return {node:state.node,steps:state.steps,events:choir.events.length}},get frames(){return renderer.info.render.frame},get embodied(){return choirCast?.objects.size||0},get hoist(){return hoist.snapshot()},get light(){return fieldLight?.state||null},get local(){return choir.publicAt(state.node)}};
  // Texture and character availability must never gate the playable scene.
  applyMaterialMaps(materialGroups,renderer,(n,total,failed)=>{review.maps=n;review.failed=failed;reportArt()}).catch(console.warn);
