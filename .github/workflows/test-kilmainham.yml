@@ -9,6 +9,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   observatory:
     runs-on: ubuntu-24.04
@@ -28,14 +29,26 @@ jobs:
       - run: |
           python3 -m http.server 8000 --bind 127.0.0.1 &
           node worlds/kaykit-kilmainham/run-dynamics.mjs
-      - name: Acquire original licensed photographs
+      - name: Restore verified originals if not already vendored
+        if: always() && hashFiles('worlds/kaykit-kilmainham/references/KD-A01.jpg', 'worlds/kaykit-kilmainham/references/KD-B01.jpg', 'worlds/kaykit-kilmainham/references/KD-C01.jpg') == ''
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46418497687
+          name: kilmainham-dynamics-evidence
+          path: kd-initial
+      - name: Verify archived reference photographs
         if: always()
         run: python3 worlds/kaykit-kilmainham/fetch-references.py
       - name: Compare all rendered frames with photographic references
         if: always()
         run: |
           python3 -m pip install --quiet pillow numpy
-          python3 worlds/kaykit-kilmainham/compare-references.py
+          if test -f worlds/kaykit-kilmainham/baseline/KD-R001/metrics.json; then
+            python3 worlds/kaykit-kilmainham/compare-references.py --baseline worlds/kaykit-kilmainham/baseline/KD-R001/metrics.json
+          else
+            python3 worlds/kaykit-kilmainham/compare-references.py
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -18,4 +20,4 @@ jobs:
           node worlds/kaykit-kilmainham/test-choir.mjs
           node --input-type=module --check < worlds/kaykit-kilmainham/level.js
           node --input-type=module --check < worlds/kaykit-kilmainham/choir-embodiments.js
-          node tools/check_docs_covenant.mjs
+          COVENANT_BASE_SHA=2dd2959749d897d5c1e90ba0c21b24cdd48d6e40 node tools/check_docs_covenant.mjs

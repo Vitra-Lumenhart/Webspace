@@ -61,6 +61,7 @@ export const BENCHMARKS=Object.freeze({
       "license": "https://creativecommons.org/licenses/by-sa/2.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Kilmainham_Jail.jpg",
       "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kilmainham_Jail.jpg",
+      "sha1": "2cf10d96c224ca9937a87d32863ebfdeb0e4a68e",
       "position": [
         0,
         1.7,

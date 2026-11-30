@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: kilmainham-reference-archive
   cancel-in-progress: false
@@ -18,7 +19,19 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - name: Acquire and verify the three licensed originals
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46418497687
+          name: kilmainham-dynamics-evidence
+          path: kd-initial
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 46418805238
+          name: kilmainham-dynamics-evidence
+          path: kd-settled
+      - name: Verify the three licensed originals from first successful run
         run: python3 worlds/kaykit-kilmainham/fetch-references.py
       - uses: actions/upload-artifact@v4
         with:
@@ -29,7 +42,9 @@ jobs:
         run: |
           mkdir -p worlds/kaykit-kilmainham/references
           cp kd-results/references/KD-*.jpg kd-results/references/PROVENANCE.json worlds/kaykit-kilmainham/references/
-          git add worlds/kaykit-kilmainham/references/
+          mkdir -p worlds/kaykit-kilmainham/baseline/KD-R001
+          cp kd-settled/metrics.json kd-settled/manifest.json worlds/kaykit-kilmainham/baseline/KD-R001/
+          git add worlds/kaykit-kilmainham/references/ worlds/kaykit-kilmainham/baseline/KD-R001/
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

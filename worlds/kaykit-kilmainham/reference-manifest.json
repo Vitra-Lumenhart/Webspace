@@ -74,7 +74,8 @@
       "fov": 60,
       "weather": "twilight",
       "seconds": 0,
-      "aim": "axial wide hall, lamp pools and dark blue sky; twilight is not yet physical night"
+      "aim": "axial wide hall, lamp pools and dark blue sky; twilight is not yet physical night",
+      "sha1": "2cf10d96c224ca9937a87d32863ebfdeb0e4a68e"
     }
   ],
   "supplemental": {
