@@ -1,0 +1,2921 @@
+{
+  "rows": [
+    {
+      "state": {
+        "station": "KD-A01",
+        "seconds": 0,
+        "mode": "day",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            4.8
+          ],
+          "quaternion": [
+            0.2674467040735619,
+            0,
+            0,
+            0.9635726544896283
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.12,
+          "sun": 1.8187599999999997,
+          "ambient": 1.485864,
+          "electric": 0,
+          "depth": 8.88,
+          "drift": [
+            0,
+            0
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": -1,
+          "storm": false,
+          "nextStrike": null
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 4,
+          "calls": 108,
+          "triangles": 467568,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.040923140001134804,
+        "p05": 0.0015069023340347006,
+        "p50": 0.006250546950317337,
+        "p95": 0.11343651968743572,
+        "displayContrastStops": 6.142730367188142,
+        "shadowFraction": 0.5563411458333334,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.007856252022910005,
+        "warmCoolIndex": 0.002998704093241972,
+        "tiles": [
+          0.013584883081760318,
+          0.17949704959642518,
+          0.013410909906651508,
+          0.019579361513875845,
+          0.04259133085795858,
+          0.018557952835933988,
+          0.03145229692158113,
+          0.018440134466586607,
+          0.030632018032954487
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-A01",
+        "seconds": 25,
+        "mode": "day",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            4.8
+          ],
+          "quaternion": [
+            0.2674467040735619,
+            0,
+            0,
+            0.9635726544896283
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.12,
+          "sun": 1.8187599999999997,
+          "ambient": 1.485864,
+          "electric": 0,
+          "depth": 9.757645909410694,
+          "drift": [
+            17,
+            11.5
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": -1,
+          "storm": false,
+          "nextStrike": null
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 6,
+          "calls": 108,
+          "triangles": 467568,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.04670068688328357,
+        "p05": 0.0013627209993073474,
+        "p50": 0.005261879706555678,
+        "p95": 0.14661110747679623,
+        "displayContrastStops": 6.648179676361049,
+        "shadowFraction": 0.5711588541666667,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.007659705230824791,
+        "warmCoolIndex": 0.012016322113769252,
+        "tiles": [
+          0.011747602514467851,
+          0.23909971443883152,
+          0.011605737662498417,
+          0.016957544587410882,
+          0.05494003076136391,
+          0.01606669053697319,
+          0.027217667337107294,
+          0.015386784966677424,
+          0.026481152320666945
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-A01",
+        "seconds": 0,
+        "mode": "twilight",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            4.8
+          ],
+          "quaternion": [
+            0.2674467040735619,
+            0,
+            0,
+            0.9635726544896283
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.84,
+          "sun": 0.43132000000000004,
+          "ambient": 0.6810480000000002,
+          "electric": 1,
+          "depth": 11.76,
+          "drift": [
+            0,
+            0
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": -1,
+          "storm": false,
+          "nextStrike": null
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 9,
+          "calls": 108,
+          "triangles": 467568,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.029042921849734362,
+        "p05": 0.0005851393188854489,
+        "p50": 0.003950687637456477,
+        "p95": 0.1386661104487208,
+        "displayContrastStops": 7.6620421785508865,
+        "shadowFraction": 0.5879947916666667,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.007420472631714538,
+        "warmCoolIndex": 0.023065430549732372,
+        "tiles": [
+          0.013728293999534607,
+          0.046408339394484466,
+          0.013976615714605654,
+          0.031394919136605866,
+          0.011590205591607299,
+          0.03133708402722933,
+          0.04506844653274241,
+          0.01894333643131522,
+          0.049006263272434444
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-A01",
+        "seconds": 25,
+        "mode": "twilight",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            4.8
+          ],
+          "quaternion": [
+            0.2674467040735619,
+            0,
+            0,
+            0.9635726544896283
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.84,
+          "sun": 0.43132000000000004,
+          "ambient": 0.6810480000000002,
+          "electric": 1,
+          "depth": 12.637645909410693,
+          "drift": [
+            17,
+            11.5
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": -1,
+          "storm": false,
+          "nextStrike": null
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 11,
+          "calls": 108,
+          "triangles": 467568,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.033946047119168356,
+        "p05": 0.0005397316821465428,
+        "p50": 0.003606254522246201,
+        "p95": 0.23713898468744582,
+        "displayContrastStops": 8.534658454038523,
+        "shadowFraction": 0.6013020833333333,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.007602955211177546,
+        "warmCoolIndex": 0.02614080273779924,
+        "tiles": [
+          0.012974576216682812,
+          0.08954684250477296,
+          0.013218099962670374,
+          0.03020660389429428,
+          0.02118218832571273,
+          0.030173198071072726,
+          0.043156763046874755,
+          0.0178787569258915,
+          0.04707107957548381
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-A01",
+        "seconds": 0,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            4.8
+          ],
+          "quaternion": [
+            0.2674467040735619,
+            0,
+            0,
+            0.9635726544896283
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            0,
+            0
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 5
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 14,
+          "calls": 108,
+          "triangles": 467568,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.02527447761294575,
+        "p05": 0.00047520184544406,
+        "p50": 0.0034614783705310395,
+        "p95": 0.11894053749871357,
+        "displayContrastStops": 7.69316892593211,
+        "shadowFraction": 0.6096614583333333,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.006789409765065884,
+        "warmCoolIndex": 0.023390279721967135,
+        "tiles": [
+          0.012619645204018563,
+          0.029265392012046667,
+          0.01286544881396243,
+          0.029625916711179232,
+          0.00773817713715184,
+          0.029689031977249248,
+          0.042222846044545174,
+          0.017354391988170435,
+          0.04621039670914237
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-A01",
+        "seconds": 4.9,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            4.8
+          ],
+          "quaternion": [
+            0.2674467040735619,
+            0,
+            0,
+            0.9635726544896283
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            3.3319999999999936,
+            2.254000000000005
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 0.10000000000000142
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 16,
+          "calls": 108,
+          "triangles": 467568,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.026245892643894295,
+        "p05": 0.00047520184544406,
+        "p50": 0.0033722996693431994,
+        "p95": 0.1286094330321293,
+        "displayContrastStops": 7.805833771850183,
+        "shadowFraction": 0.6122005208333333,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.006841759158101791,
+        "warmCoolIndex": 0.023515787131873495,
+        "tiles": [
+          0.012485114061045684,
+          0.038667454586267955,
+          0.012726483148508046,
+          0.029414639910454447,
+          0.008645635879092239,
+          0.029461414685910042,
+          0.04186669714217448,
+          0.017184607598068977,
+          0.04584788495982031
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-A01",
+        "seconds": 5,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            4.8
+          ],
+          "quaternion": [
+            0.2674467040735619,
+            0,
+            0,
+            0.9635726544896283
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            3.4000000000000057,
+            2.299999999999997
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 41.61
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 18,
+          "calls": 108,
+          "triangles": 467568,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.026282561607038533,
+        "p05": 0.00047520184544406,
+        "p50": 0.0033722996693431994,
+        "p95": 0.12920467650298437,
+        "displayContrastStops": 7.812490433600997,
+        "shadowFraction": 0.6122526041666667,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.006844819632228954,
+        "warmCoolIndex": 0.02352403145808497,
+        "tiles": [
+          0.012481673925840963,
+          0.03899762432190296,
+          0.01272334394067941,
+          0.029408046514658007,
+          0.00868783347577982,
+          0.029454222511356303,
+          0.04185681695053153,
+          0.017180616596749056,
+          0.045838562620731695
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-A01",
+        "seconds": 5.1,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            4.8
+          ],
+          "quaternion": [
+            0.2674467040735619,
+            0,
+            0,
+            0.9635726544896283
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            3.4680000000000035,
+            2.3460000000000036
+          ],
+          "flash": 0.07776108189331503,
+          "pulse": 0.43200601051841686,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 41.51
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 20,
+          "calls": 108,
+          "triangles": 467568,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.029294067597615332,
+        "p05": 0.000520609482182966,
+        "p50": 0.003540180233979779,
+        "p95": 0.15399168191081306,
+        "displayContrastStops": 7.955887530158345,
+        "shadowFraction": 0.6050911458333333,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.007562304464439873,
+        "warmCoolIndex": 0.021307624631657304,
+        "tiles": [
+          0.01275933112775879,
+          0.05970419951383376,
+          0.013013213996432033,
+          0.02986120133354276,
+          0.011477705429736945,
+          0.029999083153584936,
+          0.04259652714454273,
+          0.017553717200424385,
+          0.0466987212129901
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-A01",
+        "seconds": 5.25,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            4.8
+          ],
+          "quaternion": [
+            0.2674467040735619,
+            0,
+            0,
+            0.9635726544896283
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            3.569999999999993,
+            2.4150000000000063
+          ],
+          "flash": 0.18,
+          "pulse": 1,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 41.36
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 22,
+          "calls": 108,
+          "triangles": 467568,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.03308857542781882,
+        "p05": 0.0005397316821465428,
+        "p50": 0.0036526833774047297,
+        "p95": 0.18199538128227724,
+        "displayContrastStops": 8.153011681293588,
+        "shadowFraction": 0.5965625,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.008257544197557561,
+        "warmCoolIndex": 0.01924725911001625,
+        "tiles": [
+          0.013139163616216865,
+          0.08523749499018507,
+          0.013398664309494459,
+          0.03046433592401645,
+          0.015293263605153581,
+          0.030729827009538756,
+          0.0435616889276314,
+          0.018042231100930558,
+          0.04786252138985898
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-A01",
+        "seconds": 6,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            4.8
+          ],
+          "quaternion": [
+            0.2674467040735619,
+            0,
+            0,
+            0.9635726544896283
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            4.079999999999998,
+            2.760000000000005
+          ],
+          "flash": 0.12201063944737192,
+          "pulse": 0.6778368858187329,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 40.61
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 24,
+          "calls": 108,
+          "triangles": 467568,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.03130958759170407,
+        "p05": 0.0005397316821465428,
+        "p50": 0.0036063553703599123,
+        "p95": 0.17103747795201754,
+        "displayContrastStops": 8.063473086330204,
+        "shadowFraction": 0.6019140625,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.007902993345985635,
+        "warmCoolIndex": 0.02044609849232483,
+        "tiles": [
+          0.012888246752856155,
+          0.07409437190336261,
+          0.01314497476869727,
+          0.030070035916978537,
+          0.013558340493086981,
+          0.030243021684881608,
+          0.04292376896728912,
+          0.017724981931376924,
+          0.04710644948779824
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-A01",
+        "seconds": 10,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            4.8
+          ],
+          "quaternion": [
+            0.2674467040735619,
+            0,
+            0,
+            0.9635726544896283
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            6.799999999999997,
+            4.599999999999994
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 36.61
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 26,
+          "calls": 108,
+          "triangles": 467568,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.02838162646168225,
+        "p05": 0.00047520184544406,
+        "p50": 0.003304184574161733,
+        "p95": 0.15591711627257,
+        "displayContrastStops": 8.08342029268434,
+        "shadowFraction": 0.6164583333333333,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.0069433167194441125,
+        "warmCoolIndex": 0.024045671222986238,
+        "tiles": [
+          0.012263050875365316,
+          0.057123778246123975,
+          0.012507805657576794,
+          0.029061302168664566,
+          0.011948462964960143,
+          0.029094203965722765,
+          0.04130858259745265,
+          0.016894489523113652,
+          0.04524890642404744
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-A01",
+        "seconds": 20,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            4.8
+          ],
+          "quaternion": [
+            0.2674467040735619,
+            0,
+            0,
+            0.9635726544896283
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            13.599999999999994,
+            9.200000000000003
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 26.61
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 28,
+          "calls": 108,
+          "triangles": 467568,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.028973786819367686,
+        "p05": 0.0003254416317610636,
+        "p50": 0.003179882361959183,
+        "p95": 0.16831997017302525,
+        "displayContrastStops": 8.628886283140009,
+        "shadowFraction": 0.6222786458333334,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.006919799453463412,
+        "warmCoolIndex": 0.02433480362676047,
+        "tiles": [
+          0.01200221156697781,
+          0.06230662678867012,
+          0.012236128627733205,
+          0.02863083315530133,
+          0.015213591813610526,
+          0.0286530655106841,
+          0.040630636720244105,
+          0.016552124004492456,
+          0.04452477542120903
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-B01",
+        "seconds": 0,
+        "mode": "day",
+        "gentle": true,
+        "camera": {
+          "position": [
+            -4.7,
+            1.7,
+            -13
+          ],
+          "quaternion": [
+            0.28336651814912145,
+            -0.410055616338797,
+            0.13570545215769544,
+            0.8562370221823676
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.12,
+          "sun": 1.8187599999999997,
+          "ambient": 1.485864,
+          "electric": 0,
+          "depth": 8.88,
+          "drift": [
+            0,
+            0
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": -1,
+          "storm": false,
+          "nextStrike": null
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 31,
+          "calls": 40,
+          "triangles": 456664,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.030279144624630973,
+        "p05": 0.0013447459479147695,
+        "p50": 0.011908731245914083,
+        "p95": 0.05441675371211717,
+        "displayContrastStops": 5.237811928402747,
+        "shadowFraction": 0.48971354166666664,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.008276168472080764,
+        "warmCoolIndex": 0.012004015500987824,
+        "tiles": [
+          0.017011891449945526,
+          0.07464628527211556,
+          0.006864473649814368,
+          0.025887454203020112,
+          0.020283699664019272,
+          0.025340415155063866,
+          0.0347270227661836,
+          0.03303918622267781,
+          0.03448620652343285
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-B01",
+        "seconds": 25,
+        "mode": "day",
+        "gentle": true,
+        "camera": {
+          "position": [
+            -4.7,
+            1.7,
+            -13
+          ],
+          "quaternion": [
+            0.28336651814912145,
+            -0.410055616338797,
+            0.13570545215769544,
+            0.8562370221823676
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.12,
+          "sun": 1.8187599999999997,
+          "ambient": 1.485864,
+          "electric": 0,
+          "depth": 9.757645909410694,
+          "drift": [
+            17,
+            11.5
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": -1,
+          "storm": false,
+          "nextStrike": null
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 33,
+          "calls": 40,
+          "triangles": 456664,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.03057443351572259,
+        "p05": 0.001082255812541735,
+        "p50": 0.009513134177150852,
+        "p95": 0.04740848526953958,
+        "displayContrastStops": 5.32857106959409,
+        "shadowFraction": 0.5015234375,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.008493142145066423,
+        "warmCoolIndex": 0.01400489353050306,
+        "tiles": [
+          0.01880586136368278,
+          0.09971433665463644,
+          0.005910064698468572,
+          0.022308876618849855,
+          0.017524880400533252,
+          0.021942902284022864,
+          0.029995837561482337,
+          0.028672680889361465,
+          0.029977707657247808
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-B01",
+        "seconds": 0,
+        "mode": "twilight",
+        "gentle": true,
+        "camera": {
+          "position": [
+            -4.7,
+            1.7,
+            -13
+          ],
+          "quaternion": [
+            0.28336651814912145,
+            -0.410055616338797,
+            0.13570545215769544,
+            0.8562370221823676
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.84,
+          "sun": 0.43132000000000004,
+          "ambient": 0.6810480000000002,
+          "electric": 1,
+          "depth": 11.76,
+          "drift": [
+            0,
+            0
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": -1,
+          "storm": false,
+          "nextStrike": null
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 36,
+          "calls": 40,
+          "triangles": 456664,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.030839696467356816,
+        "p05": 0.00036805682025132033,
+        "p50": 0.008941582808562807,
+        "p95": 0.12530663246048046,
+        "displayContrastStops": 8.065714257625675,
+        "shadowFraction": 0.5127213541666666,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.006056056997256789,
+        "warmCoolIndex": 0.03417852171079714,
+        "tiles": [
+          0.0076580214865348195,
+          0.01858451569960073,
+          0.002285584118523342,
+          0.017889044088192783,
+          0.026016950195312437,
+          0.04035401284101282,
+          0.029420815147128777,
+          0.056019994895789134,
+          0.07960614895384395
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-B01",
+        "seconds": 25,
+        "mode": "twilight",
+        "gentle": true,
+        "camera": {
+          "position": [
+            -4.7,
+            1.7,
+            -13
+          ],
+          "quaternion": [
+            0.28336651814912145,
+            -0.410055616338797,
+            0.13570545215769544,
+            0.8562370221823676
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.84,
+          "sun": 0.43132000000000004,
+          "ambient": 0.6810480000000002,
+          "electric": 1,
+          "depth": 12.637645909410693,
+          "drift": [
+            17,
+            11.5
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": -1,
+          "storm": false,
+          "nextStrike": null
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 38,
+          "calls": 40,
+          "triangles": 456664,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.0319342009086898,
+        "p05": 0.00028161233533661144,
+        "p50": 0.008054194009148318,
+        "p95": 0.1428742053287554,
+        "displayContrastStops": 8.549431365370804,
+        "shadowFraction": 0.5261848958333334,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.006514916656336356,
+        "warmCoolIndex": 0.03467936137340994,
+        "tiles": [
+          0.009489074885869558,
+          0.03761228386489932,
+          0.001992433510573712,
+          0.01653197642817852,
+          0.0247885038232163,
+          0.0387218642162414,
+          0.027458086998210132,
+          0.05383855681406876,
+          0.07718150615239347
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-B01",
+        "seconds": 0,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            -4.7,
+            1.7,
+            -13
+          ],
+          "quaternion": [
+            0.28336651814912145,
+            -0.410055616338797,
+            0.13570545215769544,
+            0.8562370221823676
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            0,
+            0
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 5
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 41,
+          "calls": 40,
+          "triangles": 456664,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.028057845702263176,
+        "p05": 0.0002581193468099314,
+        "p50": 0.007595793166142934,
+        "p95": 0.12006273312506444,
+        "displayContrastStops": 8.390333357387869,
+        "shadowFraction": 0.5331380208333333,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.005387736990524142,
+        "warmCoolIndex": 0.03321344184358622,
+        "tiles": [
+          0.006281924827067499,
+          0.011582240540679323,
+          0.0018594813171698085,
+          0.015888557863617404,
+          0.0242009491692756,
+          0.037945330000053214,
+          0.026461384234906835,
+          0.052711992511017984,
+          0.07588327939494706
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-B01",
+        "seconds": 4.9,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            -4.7,
+            1.7,
+            -13
+          ],
+          "quaternion": [
+            0.28336651814912145,
+            -0.410055616338797,
+            0.13570545215769544,
+            0.8562370221823676
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            3.3319999999999936,
+            2.254000000000005
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 0.10000000000000142
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 43,
+          "calls": 40,
+          "triangles": 456664,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.02811586110805702,
+        "p05": 0.0002581193468099314,
+        "p50": 0.007360432736950205,
+        "p95": 0.11902592044906286,
+        "displayContrastStops": 8.377831186102295,
+        "shadowFraction": 0.535,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.005435180247359265,
+        "warmCoolIndex": 0.03309151275389323,
+        "tiles": [
+          0.006347305362196564,
+          0.014002339987847301,
+          0.0018081948667668807,
+          0.015652938679745192,
+          0.02397991733590199,
+          0.03764879703518332,
+          0.026125728399663165,
+          0.052327222082719484,
+          0.07543577523003947
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-B01",
+        "seconds": 5,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            -4.7,
+            1.7,
+            -13
+          ],
+          "quaternion": [
+            0.28336651814912145,
+            -0.410055616338797,
+            0.13570545215769544,
+            0.8562370221823676
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            3.4000000000000057,
+            2.299999999999997
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 41.61
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 45,
+          "calls": 40,
+          "triangles": 456664,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.028121518900819105,
+        "p05": 0.0002581193468099314,
+        "p50": 0.007360432736950205,
+        "p95": 0.11902592044906286,
+        "displayContrastStops": 8.377831186102295,
+        "shadowFraction": 0.5350520833333333,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.005437791651583258,
+        "warmCoolIndex": 0.03309044971682572,
+        "tiles": [
+          0.0063540124042407616,
+          0.014101017952801161,
+          0.0018069329289690742,
+          0.015646884992025902,
+          0.023973247453087203,
+          0.037639090348317104,
+          0.026115211549191417,
+          0.05231867250939441,
+          0.07542369493674332
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-B01",
+        "seconds": 5.1,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            -4.7,
+            1.7,
+            -13
+          ],
+          "quaternion": [
+            0.28336651814912145,
+            -0.410055616338797,
+            0.13570545215769544,
+            0.8562370221823676
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            3.4680000000000035,
+            2.3460000000000036
+          ],
+          "flash": 0.07776108189331503,
+          "pulse": 0.43200601051841686,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 41.51
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 47,
+          "calls": 40,
+          "triangles": 456664,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.029274910091811258,
+        "p05": 0.0002581193468099314,
+        "p50": 0.00774710063469895,
+        "p95": 0.12855093425780018,
+        "displayContrastStops": 8.488805758568493,
+        "shadowFraction": 0.5296744791666667,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.005749864054872485,
+        "warmCoolIndex": 0.032675200580565826,
+        "tiles": [
+          0.00710669741227824,
+          0.019388144443890983,
+          0.0019182595417142243,
+          0.016158462440434503,
+          0.024442606442764504,
+          0.03827878610114701,
+          0.026877185643465095,
+          0.053169751520075116,
+          0.0764032275885298
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-B01",
+        "seconds": 5.25,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            -4.7,
+            1.7,
+            -13
+          ],
+          "quaternion": [
+            0.28336651814912145,
+            -0.410055616338797,
+            0.13570545215769544,
+            0.8562370221823676
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            3.569999999999993,
+            2.4150000000000063
+          ],
+          "flash": 0.18,
+          "pulse": 1,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 41.36
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 49,
+          "calls": 40,
+          "triangles": 456664,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.030829648495099605,
+        "p05": 0.0003035269835488375,
+        "p50": 0.008279204040552123,
+        "p95": 0.14350412618495278,
+        "displayContrastStops": 8.475216338779964,
+        "shadowFraction": 0.52265625,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.006174819631167736,
+        "warmCoolIndex": 0.032257213366908115,
+        "tiles": [
+          0.008136133477129447,
+          0.026585727687979732,
+          0.002064654724779387,
+          0.016848974724350832,
+          0.02506124592493007,
+          0.039145854546176556,
+          0.027887322308663327,
+          0.05428948257414583,
+          0.07769431788654296
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-B01",
+        "seconds": 6,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            -4.7,
+            1.7,
+            -13
+          ],
+          "quaternion": [
+            0.28336651814912145,
+            -0.410055616338797,
+            0.13570545215769544,
+            0.8562370221823676
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            4.079999999999998,
+            2.760000000000005
+          ],
+          "flash": 0.12201063944737192,
+          "pulse": 0.6778368858187329,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 40.61
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 51,
+          "calls": 40,
+          "triangles": 456664,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.030007345122681783,
+        "p05": 0.00028161233533661144,
+        "p50": 0.007948987067360759,
+        "p95": 0.13936306143156266,
+        "displayContrastStops": 8.513559535003989,
+        "shadowFraction": 0.5270833333333333,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.005955445341890607,
+        "warmCoolIndex": 0.03248157653736567,
+        "tiles": [
+          0.00762030139834933,
+          0.02346477599079882,
+          0.001969283478833758,
+          0.01639823526622479,
+          0.02464987437586188,
+          0.038585597063516365,
+          0.0272248216347533,
+          0.05355921336234561,
+          0.07684991720050437
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-B01",
+        "seconds": 10,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            -4.7,
+            1.7,
+            -13
+          ],
+          "quaternion": [
+            0.28336651814912145,
+            -0.410055616338797,
+            0.13570545215769544,
+            0.8562370221823676
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            6.799999999999997,
+            4.599999999999994
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 36.61
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 53,
+          "calls": 40,
+          "triangles": 456664,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.02857925685219889,
+        "p05": 0.00019358951010744856,
+        "p50": 0.007115285441069173,
+        "p95": 0.13117886774245366,
+        "displayContrastStops": 8.804618563778426,
+        "shadowFraction": 0.5376302083333333,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.005615256008411103,
+        "warmCoolIndex": 0.03303673735161193,
+        "tiles": [
+          0.0069202044033612594,
+          0.020881606156550294,
+          0.001722246112510328,
+          0.015260624290911361,
+          0.023616430034329266,
+          0.037147980021301895,
+          0.025555385276558932,
+          0.05166516891809349,
+          0.07470381855082518
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-B01",
+        "seconds": 20,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            -4.7,
+            1.7,
+            -13
+          ],
+          "quaternion": [
+            0.28336651814912145,
+            -0.410055616338797,
+            0.13570545215769544,
+            0.8562370221823676
+          ],
+          "fov": 65,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            13.599999999999994,
+            9.200000000000003
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 26.61
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 55,
+          "calls": 40,
+          "triangles": 456664,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 89,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.028835296082165864,
+        "p05": 0.00019358951010744856,
+        "p50": 0.006744474670061328,
+        "p95": 0.13811769309387853,
+        "displayContrastStops": 8.878926168098324,
+        "shadowFraction": 0.5408203125,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.005736419010242025,
+        "warmCoolIndex": 0.03298393570547538,
+        "tiles": [
+          0.00767189593487824,
+          0.026348407672696365,
+          0.0016203648525289376,
+          0.014792904840207665,
+          0.023187371639742074,
+          0.03655967303045178,
+          0.02487253694226625,
+          0.05089057776231886,
+          0.0738121215144098
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-C01",
+        "seconds": 0,
+        "mode": "day",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            18
+          ],
+          "quaternion": [
+            0.12717318493447508,
+            0,
+            0,
+            0.99188052760079
+          ],
+          "fov": 60,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.12,
+          "sun": 1.8187599999999997,
+          "ambient": 1.485864,
+          "electric": 0,
+          "depth": 8.88,
+          "drift": [
+            0,
+            0
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": -1,
+          "storm": false,
+          "nextStrike": null
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 58,
+          "calls": 141,
+          "triangles": 471152,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 99,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.03987006450403989,
+        "p05": 0.0015848680730558141,
+        "p50": 0.024178788223884324,
+        "p95": 0.08778239592910458,
+        "displayContrastStops": 5.704866665948771,
+        "shadowFraction": 0.392421875,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.008295640849203938,
+        "warmCoolIndex": 0.009628502694640315,
+        "tiles": [
+          0.018512100967666534,
+          0.1423442091856893,
+          0.018874033769037128,
+          0.028648520428374378,
+          0.02214088695607009,
+          0.02832601732965482,
+          0.025791687567569,
+          0.03493669885049081,
+          0.03894365456736629
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-C01",
+        "seconds": 25,
+        "mode": "day",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            18
+          ],
+          "quaternion": [
+            0.12717318493447508,
+            0,
+            0,
+            0.99188052760079
+          ],
+          "fov": 60,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.12,
+          "sun": 1.8187599999999997,
+          "ambient": 1.485864,
+          "electric": 0,
+          "depth": 9.757645909410694,
+          "drift": [
+            17,
+            11.5
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": -1,
+          "storm": false,
+          "nextStrike": null
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 60,
+          "calls": 141,
+          "triangles": 471152,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 99,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.04057749454166102,
+        "p05": 0.0014328729529948705,
+        "p50": 0.021103496657350368,
+        "p95": 0.06173085612889513,
+        "displayContrastStops": 5.334016947581,
+        "shadowFraction": 0.40533854166666666,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.00770470606096821,
+        "warmCoolIndex": 0.013258522902006853,
+        "tiles": [
+          0.016037720545217724,
+          0.18106419719042502,
+          0.016344134476006415,
+          0.024821281567211504,
+          0.021982682379312203,
+          0.024511882423344566,
+          0.022360326451490106,
+          0.027779944820122936,
+          0.029818100024615633
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-C01",
+        "seconds": 0,
+        "mode": "twilight",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            18
+          ],
+          "quaternion": [
+            0.12717318493447508,
+            0,
+            0,
+            0.99188052760079
+          ],
+          "fov": 60,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.84,
+          "sun": 0.43132000000000004,
+          "ambient": 0.6810480000000002,
+          "electric": 1,
+          "depth": 11.76,
+          "drift": [
+            0,
+            0
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": -1,
+          "storm": false,
+          "nextStrike": null
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 63,
+          "calls": 141,
+          "triangles": 471152,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 99,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.024282562451937696,
+        "p05": 0.0006042615188490256,
+        "p50": 0.006512090792594475,
+        "p95": 0.12189280267445657,
+        "displayContrastStops": 7.436469063501921,
+        "shadowFraction": 0.5918619791666667,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.0062524616754265185,
+        "warmCoolIndex": 0.019725867380927086,
+        "tiles": [
+          0.020746606272019085,
+          0.03914401544947289,
+          0.02144460033965325,
+          0.045610089357630244,
+          0.017757456640023116,
+          0.045034565103573294,
+          0.008359376645904642,
+          0.010554715891946677,
+          0.009924873296036928
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-C01",
+        "seconds": 25,
+        "mode": "twilight",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            18
+          ],
+          "quaternion": [
+            0.12717318493447508,
+            0,
+            0,
+            0.99188052760079
+          ],
+          "fov": 60,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.84,
+          "sun": 0.43132000000000004,
+          "ambient": 0.6810480000000002,
+          "electric": 1,
+          "depth": 12.637645909410693,
+          "drift": [
+            17,
+            11.5
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": -1,
+          "storm": false,
+          "nextStrike": null
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 65,
+          "calls": 141,
+          "triangles": 471152,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 99,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.02638371116848239,
+        "p05": 0.0005397316821465428,
+        "p50": 0.005515275815814365,
+        "p95": 0.14857367929938786,
+        "displayContrastStops": 7.860466611429036,
+        "shadowFraction": 0.6408072916666666,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.006269704274383255,
+        "warmCoolIndex": 0.021156633495560948,
+        "tiles": [
+          0.01969899766541703,
+          0.06770466377870098,
+          0.020370494295608856,
+          0.04377449212485872,
+          0.018524314985750922,
+          0.043209370750532224,
+          0.007402053286408459,
+          0.008895643214916022,
+          0.007800748734495525
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-C01",
+        "seconds": 0,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            18
+          ],
+          "quaternion": [
+            0.12717318493447508,
+            0,
+            0,
+            0.99188052760079
+          ],
+          "fov": 60,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            0,
+            0
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 5
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 68,
+          "calls": 141,
+          "triangles": 471152,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 99,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.020893278132662972,
+        "p05": 0.0005397316821465428,
+        "p50": 0.004776953480693728,
+        "p95": 0.10258887338098135,
+        "displayContrastStops": 7.326597221620341,
+        "shadowFraction": 0.6505338541666666,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.005634929586529577,
+        "warmCoolIndex": 0.019260453484497956,
+        "tiles": [
+          0.01919210324464103,
+          0.025523130420686622,
+          0.019867828282787273,
+          0.0428705521287364,
+          0.01585636276849523,
+          0.04236359330889556,
+          0.006906334055689239,
+          0.008059438547587085,
+          0.007465742961285501
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-C01",
+        "seconds": 4.9,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            18
+          ],
+          "quaternion": [
+            0.12717318493447508,
+            0,
+            0,
+            0.99188052760079
+          ],
+          "fov": 60,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            3.3319999999999936,
+            2.254000000000005
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 0.10000000000000142
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 70,
+          "calls": 141,
+          "triangles": 471152,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 99,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.021515104428435867,
+        "p05": 0.0005397316821465428,
+        "p50": 0.00469499374785167,
+        "p95": 0.11202806045485557,
+        "displayContrastStops": 7.453464714438281,
+        "shadowFraction": 0.6552213541666667,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.005661371368422492,
+        "warmCoolIndex": 0.019350492050850987,
+        "tiles": [
+          0.019004254479841855,
+          0.03276371421617803,
+          0.01967209697431491,
+          0.04253714046910721,
+          0.015879104518252096,
+          0.042023673563077284,
+          0.006737894065813904,
+          0.00789414920114474,
+          0.007164236609921836
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-C01",
+        "seconds": 5,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            18
+          ],
+          "quaternion": [
+            0.12717318493447508,
+            0,
+            0,
+            0.99188052760079
+          ],
+          "fov": 60,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            3.4000000000000057,
+            2.299999999999997
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 41.61
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 72,
+          "calls": 141,
+          "triangles": 471152,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 99,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.021535105179912247,
+        "p05": 0.0005397316821465428,
+        "p50": 0.00469499374785167,
+        "p95": 0.1126614590640744,
+        "displayContrastStops": 7.461591402161802,
+        "shadowFraction": 0.6553255208333333,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.005663161103588616,
+        "warmCoolIndex": 0.019355134676067004,
+        "tiles": [
+          0.018997844530817952,
+          0.03298987195005265,
+          0.01966644530112241,
+          0.0425272329317909,
+          0.01588141136905857,
+          0.04201368914266221,
+          0.006733639557784944,
+          0.007889915924188404,
+          0.007155430957192523
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-C01",
+        "seconds": 5.1,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            18
+          ],
+          "quaternion": [
+            0.12717318493447508,
+            0,
+            0,
+            0.99188052760079
+          ],
+          "fov": 60,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            3.4680000000000035,
+            2.3460000000000036
+          ],
+          "flash": 0.07776108189331503,
+          "pulse": 0.43200601051841686,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 41.51
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 74,
+          "calls": 141,
+          "triangles": 471152,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 99,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.0237709131778433,
+        "p05": 0.0005397316821465428,
+        "p50": 0.005066297096813987,
+        "p95": 0.13106039846196268,
+        "displayContrastStops": 7.67964954115286,
+        "shadowFraction": 0.63765625,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.006294765674809189,
+        "warmCoolIndex": 0.018026025347936313,
+        "tiles": [
+          0.019398698570457642,
+          0.04799104209063256,
+          0.020087710138627438,
+          0.043228723486128835,
+          0.016663491398477552,
+          0.04276401524533086,
+          0.00709154506417299,
+          0.008251128786739682,
+          0.008461871835804274
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-C01",
+        "seconds": 5.25,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            18
+          ],
+          "quaternion": [
+            0.12717318493447508,
+            0,
+            0,
+            0.99188052760079
+          ],
+          "fov": 60,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            3.569999999999993,
+            2.4150000000000063
+          ],
+          "flash": 0.18,
+          "pulse": 1,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 41.36
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 76,
+          "calls": 141,
+          "triangles": 471152,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 99,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.026624694309334503,
+        "p05": 0.0005425241303951921,
+        "p50": 0.00548611817508218,
+        "p95": 0.1493121433093591,
+        "displayContrastStops": 7.8613310543861825,
+        "shadowFraction": 0.6193489583333334,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.006957742889367991,
+        "warmCoolIndex": 0.016810358466706678,
+        "tiles": [
+          0.019928923910022846,
+          0.06637783697041473,
+          0.020671729958452807,
+          0.04416498654932957,
+          0.017718430246593614,
+          0.043777070177153696,
+          0.007574352093811069,
+          0.0087430199451108,
+          0.010620999085409312
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-C01",
+        "seconds": 6,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            18
+          ],
+          "quaternion": [
+            0.12717318493447508,
+            0,
+            0,
+            0.99188052760079
+          ],
+          "fov": 60,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            4.079999999999998,
+            2.760000000000005
+          ],
+          "flash": 0.12201063944737192,
+          "pulse": 0.6778368858187329,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 40.61
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 78,
+          "calls": 141,
+          "triangles": 471152,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 99,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.025189459310283654,
+        "p05": 0.0005397316821465428,
+        "p50": 0.005095506561416732,
+        "p95": 0.14089221227808016,
+        "displayContrastStops": 7.783932828821122,
+        "shadowFraction": 0.628984375,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.006602462563714716,
+        "warmCoolIndex": 0.017507635152405932,
+        "tiles": [
+          0.019576990944751346,
+          0.0581572994313098,
+          0.020289718811051904,
+          0.0435516197282153,
+          0.017159261501399986,
+          0.043103747480000405,
+          0.007259024257803716,
+          0.008424683190920192,
+          0.00915456086983139
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-C01",
+        "seconds": 10,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            18
+          ],
+          "quaternion": [
+            0.12717318493447508,
+            0,
+            0,
+            0.99188052760079
+          ],
+          "fov": 60,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            6.799999999999997,
+            4.599999999999994
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 36.61
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 80,
+          "calls": 141,
+          "triangles": 471152,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 99,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.022494793379835468,
+        "p05": 0.00047520184544406,
+        "p50": 0.004364964491044704,
+        "p95": 0.13206064442686527,
+        "displayContrastStops": 7.8440086068131984,
+        "shadowFraction": 0.6618880208333333,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.005703222403597052,
+        "warmCoolIndex": 0.01956962278314187,
+        "tiles": [
+          0.018696616874557398,
+          0.04401238625795499,
+          0.019344152808069934,
+          0.04198400518168353,
+          0.016189314667574707,
+          0.04145837509321653,
+          0.00646648775155351,
+          0.007618224754932092,
+          0.006683593300619853
+        ]
+      }
+    },
+    {
+      "state": {
+        "station": "KD-C01",
+        "seconds": 20,
+        "mode": "storm",
+        "gentle": true,
+        "camera": {
+          "position": [
+            0,
+            1.7,
+            18
+          ],
+          "quaternion": [
+            0.12717318493447508,
+            0,
+            0,
+            0.99188052760079
+          ],
+          "fov": 60,
+          "aspect": 1.3333333333333333
+        },
+        "light": {
+          "phase": 0.92,
+          "sun": 0.27715999999999996,
+          "ambient": 0.591624,
+          "electric": 1,
+          "depth": 13.2,
+          "drift": [
+            13.599999999999994,
+            9.200000000000003
+          ],
+          "flash": 0,
+          "pulse": 0,
+          "thunder": false,
+          "strike": 0,
+          "storm": true,
+          "nextStrike": 26.61
+        },
+        "exposure": 0.98,
+        "render": {
+          "frame": 82,
+          "calls": 141,
+          "triangles": 471152,
+          "points": 0,
+          "lines": 0
+        },
+        "memory": {
+          "geometries": 99,
+          "textures": 13
+        },
+        "assets": {
+          "maps": 5,
+          "failed": [],
+          "characters": 0,
+          "characterFailed": 0
+        },
+        "shaderFallback": false
+      },
+      "metrics": {
+        "mean": 0.022518307668694594,
+        "p05": 0.00047520184544406,
+        "p50": 0.004053718070935506,
+        "p95": 0.14369984777244355,
+        "displayContrastStops": 7.965778128749447,
+        "shadowFraction": 0.6688671875,
+        "nearWhiteFraction": 0,
+        "edgeEnergy": 0.005655210302440962,
+        "warmCoolIndex": 0.019615883692403253,
+        "tiles": [
+          0.01832195033548912,
+          0.047099769305072196,
+          0.0189681774435093,
+          0.04133064433132193,
+          0.016427262175516783,
+          0.04080790522491269,
+          0.006145746367418118,
+          0.007294982773284427,
+          0.00625408097425367
+        ]
+      }
+    }
+  ],
+  "errors": []
+}
