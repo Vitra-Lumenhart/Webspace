@@ -1,0 +1,37 @@
+name: Kilmainham photographic reference archive
+on:
+  push:
+    branches: [kilmainham-dynamics]
+    paths:
+      - '.github/workflows/archive-kilmainham-references.yml'
+      - 'worlds/kaykit-kilmainham/reference-manifest.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kilmainham-reference-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    if: github.ref == 'refs/heads/kilmainham-dynamics'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Acquire and verify the three licensed originals
+        run: python3 worlds/kaykit-kilmainham/fetch-references.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KD-R001-original-photographs
+          path: kd-results/references/
+          if-no-files-found: error
+      - name: Preserve original JPEGs and attribution in the active branch
+        run: |
+          mkdir -p worlds/kaykit-kilmainham/references
+          cp kd-results/references/KD-*.jpg kd-results/references/PROVENANCE.json worlds/kaykit-kilmainham/references/
+          git add worlds/kaykit-kilmainham/references/
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "KD-R001: archive three licensed original photographic witnesses"
+          git push origin HEAD:kilmainham-dynamics
