@@ -425,7 +425,7 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Invariant impact:** Independent world only; shared vendor unchanged; R003 rollback 1919c743f3bbcba780cd1a8e82476582ac22229e.
 
-**Evidence:** [Level](worlds/kaykit-kilmainham/index.html), [layout](worlds/kaykit-kilmainham/layout.mjs), [browser test](worlds/kaykit-kilmainham/test-browser.mjs).
+**Evidence:** [Level](worlds/kaykit-kilmainham/index.html), [layout](history/kaykit-kilmainham-r004/layout.mjs), [browser test](history/kaykit-kilmainham-r004/test-browser.mjs).
 <!-- /WEBSPACE-LEDGER -->
 
 <!-- WEBSPACE-LEDGER id="R0028" date="2026-11-25" -->
@@ -439,7 +439,7 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 
 **Invariant impact:** World-specific layout and CI only, shared vendor unchanged. Prior commit 6a16d1f87ab68ada225f0edd7d62690f91db830c retained.
 
-**Evidence:** [Route passed, browser install failed](https://github.com/Vitra-Lumenhart/Webspace/actions/runs/45737977286), [workflow](.github/workflows/test-kilmainham.yml), [layout test](worlds/kaykit-kilmainham/test-layout.mjs).
+**Evidence:** [Route passed, browser install failed](https://github.com/Vitra-Lumenhart/Webspace/actions/runs/45737977286), [workflow](.github/workflows/test-kilmainham.yml), [layout test](history/kaykit-kilmainham-r004/test-layout.mjs).
 <!-- /WEBSPACE-LEDGER -->
 
 <!-- WEBSPACE-LEDGER id="R0029" date="2026-11-26" -->
