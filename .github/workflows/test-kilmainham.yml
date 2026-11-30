@@ -31,6 +31,11 @@ jobs:
       - name: Acquire original licensed photographs
         if: always()
         run: python3 worlds/kaykit-kilmainham/fetch-references.py
+      - name: Compare all rendered frames with photographic references
+        if: always()
+        run: |
+          python3 -m pip install --quiet pillow numpy
+          python3 worlds/kaykit-kilmainham/compare-references.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -602,3 +602,11 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 **Not yet:** Browser run, pixel-level photo registration, absolute HDR probes, eye dynamics and Pages release.
 **Invariant impact:** Lab only; existing player mechanics unchanged. Canonical entry corrected.
 **Evidence:** [Specification](worlds/kaykit-kilmainham/DYNAMICS_R001.md), [manifest](worlds/kaykit-kilmainham/reference-manifest.json), [workflow](.github/workflows/test-kilmainham.yml).
+
+<!-- WEBSPACE-LEDGER id="KD-R001-COMPARE" date="2026-11-30" -->
+### 2026-11-30 · KD-R001-COMPARE — Reference analysis
+**Backwards:** R001 fixed camera and photo manifest.
+**Forwards:** Automated signed display-metric comparison and optional previous-run comparison, material-settle wait.
+**Not yet:** Verified browser results, geometric registration, physical light or eye calibration.
+**Invariant impact:** Laboratory only.
+**Evidence:** [comparison script](worlds/kaykit-kilmainham/compare-references.py).
