@@ -45,3 +45,7 @@ At the rear-throne bank threshold, two physical Minecraft-style frames stand at 
 
 ## GRG-R0008 — The Gilded Penumbra
 A material and architectural depth pass: textured ashlar, marble, floor inlays, mahogany and brass; gallery coffers and relief; four classic-style chandeliers and four brass-caged desks; room-local cached soft shadows and lighting. Depth toggle compares material/light treatments (not geometry). Eight-room layout and both banks' mechanics unchanged. Backwards eadf4b33e011d92fb036b9866a30c73e890c6ef3. Forwards: browser visual/GPU comparison. Evidence: 16 static/syntax checks. Not yet: live shader compile, browser visual validation, measured GPU performance. See GILDED_PENUMBRA.md.
+
+
+## GRG-R0009 — Hester's traveling folio
+Six bespoke conversation leaves, map, five names, sample purses, practice writ and seven cast destinations. No new account or persistence. Existing lessons remain. Backwards: 926bf7f3f285ee4bf4595684e153cd02cd0a0948; forwards: extend conversation-specific interfaces to others. Evidence: 27 checks; no browser playtest. See HESTER_FOLIO.md.
