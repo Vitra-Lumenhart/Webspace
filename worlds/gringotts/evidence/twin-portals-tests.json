@@ -1,0 +1,43 @@
+{
+  "revision": "GRG-R0007",
+  "predecessor": "eeff35756864f328b01df03834f6345fc98ad3fe",
+  "checks": [
+    "two separate WebGL frames",
+    "hub description",
+    "return faces both doors",
+    "distinct physical portal markers and corrected legacy return marker",
+    "default portal button label",
+    "both ribbon destinations",
+    "marker activates selected edition",
+    "edition-aware activation",
+    "fixed allowlisted destinations",
+    "fallback return orientation",
+    "fallback edition selection",
+    "fallback allowlisted destinations",
+    "fallback two ribbon actions",
+    "fallback default label",
+    "fallback two physical portals",
+    "fallback spatial portal markers",
+    "fallback marker activation",
+    "WebGL runtime syntax",
+    "fallback runtime syntax",
+    "flagship return and original bank runtime retained"
+  ],
+  "scope": "Static source assertions and syntax only; no browser or GPU traversal.",
+  "portals": [
+    {
+      "worldX": -4.7,
+      "z": 38,
+      "edition": "classic",
+      "destination": "worlds/gringotts/legacy.html?ws_v=1&ws_entry=gringotts-gerudo"
+    },
+    {
+      "worldX": 4.7,
+      "z": 38,
+      "edition": "flagship",
+      "destination": "worlds/gringotts/index.html?ws_v=1&ws_entry=gringotts-gerudo"
+    }
+  ],
+  "return": "worlds/fortress/index.html?ws_v=1&ws_entry=fortress-bank-rear",
+  "mechanics": "Both bank pages left byte-identical; shared renderer changes confined to fortress bank hub, portal routing and return orientation/marker. Old bank still uses its prior local storage and banking demo."
+}
