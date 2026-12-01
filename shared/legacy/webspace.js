@@ -41,7 +41,7 @@ const worlds={
     nodes:{
       throne:{label:'Throne room · origin',p:[0,1.72,0],yaw:0,desc:'The royal avenue leads forward. Beyond the throne, a previously overlooked arch opens into the private Gerudo banking passage.',links:['hall','royal_rear']},
       royal_rear:{label:'Behind the throne',p:[0,1.72,18],yaw:Math.PI,desc:'Gold sand drifts through a secret rear arch. A brass arrow names the newest foreign enterprise: Gringotts, Gerudo branch.',links:['throne','bank_gate']},
-      bank_gate:{label:'Gerudo bank threshold',p:[0,1.72,30],yaw:Math.PI,desc:'A prismatic doorway is contracted to the Gringotts branch. Your journey does not travel with you.',links:['royal_rear'],portal:{world:'gringotts',node:'arrival',entryTag:'gringotts-gerudo'}},
+      bank_gate:{label:'Gerudo bank threshold',p:[0,1.72,30],yaw:Math.PI,desc:'Two prismatic doorways: Classic Gringotts and the House of Honest Measures. Choose either; no journey data is sent.',links:['royal_rear'],portal:{world:'gringotts',node:'arrival',entryTag:'gringotts-gerudo'}},
       hall:{label:'Correspondents’ Den',p:[0,1.72,-22],yaw:0,desc:'A restrained podium sits on the throne-side left; turn around to see the monitors and rows of chairs facing the throne.',links:['throne','court']},
       court:{label:'Sky courtyard',p:[0,1.72,-33],yaw:0,desc:'An unlit Persian-French chandelier hangs in the open day sky, waiting for a future dramatic lighting cue.',links:['hall','crossroads']},
       crossroads:{label:'Four-way crossroads',p:[0,1.72,-43],yaw:0,desc:'A small crossing: the dungeon cell is left, an empty treasury alcove is right, and the arcaded passage continues ahead.',links:['court','cell','treasury','cloister']},
@@ -89,7 +89,7 @@ const PORTAL_ENTRIES=Object.freeze({
   'fortress-gate':Object.freeze({world:'fortress',node:'portal',yaw:Math.PI}),
   'chuzhoy-north':Object.freeze({world:'garden',node:'arrival',yaw:Math.PI}),
   'gringotts-gerudo':Object.freeze({world:'gringotts',node:'arrival',yaw:0}),
-  'fortress-bank-rear':Object.freeze({world:'fortress',node:'bank_gate',yaw:0})
+  'fortress-bank-rear':Object.freeze({world:'fortress',node:'bank_gate',yaw:Math.PI})
 });
 const entryHint=Portal.parseArrival(location.search,{validEntries:Object.keys(PORTAL_ENTRIES)});
 const initialBank=document.documentElement.dataset.startWorld==='gringotts';
@@ -655,7 +655,8 @@ function geometryFor(world){
    // The throne's main furniture stays in place; a discoverable procession skirts it.
    b.box(0,8.6,23,20,.65,20,[.40,.31,.33],5);
    b.ellipsoid(0,8.5,23,2.2,.38,2.2,5,10,[.89,.73,.33],5);
-   portals.push(b.emitPortalFrame(0,38,7.4,8.2));
+   portals.push(b.emitPortalFrame(-4.7,38,7.4,8.2));
+   portals.push(b.emitPortalFrame(4.7,38,7.4,8.2));
    // Hanging tapestries, warm gilt axes, and raised cheek stones.
    for(let j=0;j<10;j++){
      const z=3-j*8.0;
@@ -1303,7 +1304,12 @@ function drawMarkers(t){
  const items=n.links.map(id=>({id,label:w.nodes[id].label,p:w.nodes[id].p}));
  if(state.world==='fortress'&&state.node==='hall')items.push({screen:true,label:'Inspect VNN Screen',p:[5.9,4.3,-25.45]});
  if(n.interact)items.push({interact:true,label:'Inspect '+n.label,p:[n.p[0]+1.5,n.p[1]+2.8,n.p[2]-3.6]});
- if(n.portal)items.push({portal:true,world:n.portal.world,id:n.portal.node,label:'ENTER '+worlds[n.portal.world].name,p:state.world==='fortress'?[0,3.7,-84]:[14,4.4,-34]});
+ if(n.portal){
+   if(state.world==='fortress'&&state.node==='bank_gate'){
+     items.push({portal:true,edition:'classic',label:'CLASSIC GRINGOTTS',p:[-4.7,3.7,38]});
+     items.push({portal:true,edition:'flagship',label:'NEW GRINGOTTS',p:[4.7,3.7,38]});
+   }else items.push({portal:true,world:n.portal.world,id:n.portal.node,label:'ENTER '+worlds[n.portal.world].name,p:state.world==='fortress'?[0,3.7,-84]:state.world==='gringotts'?[0,3.7,41]:[14,4.4,-34]});
+ }
  // Nearby viewpoint nodes only; landmark compass stays visible and doesn't pretend teleporting is arbitrary.
  for(const item of items){
    const anchor=item.portal?item.p:[item.p[0],item.p[1]+.75,item.p[2]];
@@ -1328,7 +1334,7 @@ function drawMarkers(t){
 }
 function showPortalControl(){
  const n=node(),b=$('portalAction');
- if(n.portal){b.classList.add('visible');b.textContent='◈ Enter '+worlds[n.portal.world].name;}
+ if(n.portal){b.classList.add('visible');b.textContent=state.world==='fortress'&&state.node==='bank_gate'?'◈ Enter new Gringotts':'◈ Enter '+worlds[n.portal.world].name;}
  else b.classList.remove('visible');
 }
 function refresh(){
@@ -1343,7 +1349,7 @@ function renderTravelRibbon(){
    const button=document.createElement('button');button.type='button';button.className='ribbon-item '+kind;button.textContent=text;button.addEventListener('click',fn);ribbon.append(button);
  };
  for(const id of n.links)add('↗ '+w.nodes[id].label,()=>go(id),'walk');
- if(n.portal)add('◈ Enter '+worlds[n.portal.world].name,activateCurrentPortal,'portal');
+ if(n.portal){if(state.world==='fortress'&&state.node==='bank_gate'){add('◈ Classic Gringotts',()=>activateCurrentPortal('classic'),'portal');add('◈ New Gringotts',()=>activateCurrentPortal('flagship'),'portal');}else add('◈ Enter '+worlds[n.portal.world].name,()=>activateCurrentPortal(),'portal');}
  if(state.world==='fortress'&&state.node==='hall')add('▣ VNN screen',()=>vnn.focus(),'screen');
  if(n.interact)add('✧ '+({directory:'Branch directory',contract:'Sign guest contract',ledger:'View mock ledger',proton:'Proton services',calendar:'Open wall calendar',vault:'Inspect vault doors',privacy:'Privacy charter'}[n.interact]||'Inspect'),()=>openBankDesk(n.interact),'screen');
 }
@@ -1386,7 +1392,7 @@ function previousNode(){const h=state.history;for(let i=h.length-2;i>=0;i--){if(
 function rotate(d){yaw+=d;state.yaw=yaw;persist();}
 function tilt(d){pitch=clamp(pitch+d,-.72,1.18);state.pitch=pitch;persist();}
 function clickTarget(x,y){
- for(const item of [...targets].reverse())if(Math.hypot(x-item.x,y-item.y)<=item.r+11){if(item.portal)activateCurrentPortal();else if(item.screen)vnn.focus();else if(item.interact)openBankDesk(node().interact);else go(item.id,item.world||state.world);return true;}
+ for(const item of [...targets].reverse())if(Math.hypot(x-item.x,y-item.y)<=item.r+11){if(item.portal)activateCurrentPortal(item.edition);else if(item.screen)vnn.focus();else if(item.interact)openBankDesk(node().interact);else go(item.id,item.world||state.world);return true;}
  return false;
 }
 canvas.addEventListener('pointerdown',e=>{pointer={x:e.clientX,y:e.clientY,originX:e.clientX,originY:e.clientY,moved:false};canvas.setPointerCapture(e.pointerId);});
@@ -1414,7 +1420,7 @@ function landAtPortalTag(world,tag){
  yaw=anchor.yaw;pitch=0;state.yaw=yaw;state.pitch=0;
  saveVisit();refresh();
 }
-function activateCurrentPortal(){
+function activateCurrentPortal(edition){
  const p=node().portal;if(!p||anim||portalTransition)return;
  try{
    Portal.activate(p,{
@@ -1423,7 +1429,7 @@ function activateCurrentPortal(){
        const crossWorldPages={
          garden:'../chuzhoy/index.html?ws_v=1&ws_entry=chuzhoy-north',
          fortress:'../fortress/index.html?ws_v=1&ws_entry='+(state.world==='gringotts'?'fortress-bank-rear':'fortress-gate'),
-         gringotts:'../gringotts/index.html?ws_v=1&ws_entry=gringotts-gerudo'
+         gringotts:(state.world==='fortress'&&state.node==='bank_gate'&&edition==='classic'?'../gringotts/legacy.html':'../gringotts/index.html')+'?ws_v=1&ws_entry=gringotts-gerudo'
        };
        if(crossWorldPages[world]){
          location.assign(new URL(crossWorldPages[world],location.href));

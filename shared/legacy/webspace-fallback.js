@@ -9,7 +9,7 @@ function launch(){
  const canvas=$('view'), ctx=canvas.getContext('2d',{alpha:true}),over=$('navOverlay').getContext('2d');
  if(!ctx){$('status').textContent='Neither WebGL2 nor Canvas 2D is available in this browser.';return;}
  $('status').textContent='Canvas 2D view · portable navigation mode';
- const entries={'fortress-gate':['fortress','portal',Math.PI],'chuzhoy-north':['garden','arrival',Math.PI],'gringotts-gerudo':['gringotts','arrival',0],'fortress-bank-rear':['fortress','bank_gate',0]};
+ const entries={'fortress-gate':['fortress','portal',Math.PI],'chuzhoy-north':['garden','arrival',Math.PI],'gringotts-gerudo':['gringotts','arrival',0],'fortress-bank-rear':['fortress','bank_gate',Math.PI]};
  const query=new URLSearchParams(location.search),tag=query.get('ws_v')==='1'&&query.getAll('ws_entry').length===1?query.get('ws_entry'):null;
  const start=Object.prototype.hasOwnProperty.call(entries,tag||'')?entries[tag]:(document.documentElement.dataset.startWorld==='gringotts'?entries['gringotts-gerudo']:['fortress','throne',0]);
  let world=start[0],id=start[1],yaw=start[2],pitch=0,pos=[...g[world].nodes[id].p],anim=null,history=[],pointer=null,markers=[],drawer='',turningPortal=false;
@@ -21,11 +21,11 @@ function launch(){
  function heading(a,b){return Math.atan2(-(b[0]-a[0]),-(b[2]-a[2]))}
  function step(to){if(anim||!g[world].nodes[to])return;const p=[...g[world].nodes[to].p];let target=heading(pos,p),delta=(target-yaw+3*Math.PI)%TAU-Math.PI;anim={from:[...pos],to:p,t:performance.now(),startYaw:yaw,endYaw:yaw+delta,toId:to};}
  function move(newWorld,newId,newYaw){world=newWorld;id=newId;pos=[...g[world].nodes[id].p];yaw=newYaw;pitch=0;anim=null;history.push({world,node:id,time:new Date().toISOString()});refresh()}
- function activate(){const n=at();if(!n.portal||anim||turningPortal)return;
+ function activate(edition){const n=at();if(!n.portal||anim||turningPortal)return;
   const entry=entries[n.portal.entryTag];if(!entry||entry[0]!==n.portal.world||entry[1]!==n.portal.node){notify('Unpublished portal destination');return;}
   turningPortal=true;$('main').classList.add('portal-wiggle');
   setTimeout(()=>{turningPortal=false;$('main').classList.remove('portal-wiggle');
-   const targets={garden:'../chuzhoy/index.html?ws_v=1&ws_entry=chuzhoy-north',fortress:'../fortress/index.html?ws_v=1&ws_entry='+(world==='gringotts'?'fortress-bank-rear':'fortress-gate'),gringotts:'../gringotts/index.html?ws_v=1&ws_entry=gringotts-gerudo'};
+   const targets={garden:'../chuzhoy/index.html?ws_v=1&ws_entry=chuzhoy-north',fortress:'../fortress/index.html?ws_v=1&ws_entry='+(world==='gringotts'?'fortress-bank-rear':'fortress-gate'),gringotts:(world==='fortress'&&id==='bank_gate'&&edition==='classic'?'../gringotts/legacy.html':'../gringotts/index.html')+'?ws_v=1&ws_entry=gringotts-gerudo'};
    if(targets[entry[0]])location.assign(new URL(targets[entry[0]],location.href));
    else move(...entry);
   },380);
@@ -36,10 +36,10 @@ function launch(){
   world==='fortress'&&id==='throne'?'Continue down the procession, or turn behind the throne to find the new bank passage.':'A connected chapter of the Webspace. Use the destination ribbon to travel.';
   const ribbon=$('travelRibbon');ribbon.replaceChildren();const add=(name,fn,cls)=>{const b=document.createElement('button');b.type='button';b.className='ribbon-item '+cls;b.textContent=name;b.onclick=fn;ribbon.append(b)};
   for(const link of at().links)add('↗ '+label(world,link),()=>step(link),'walk');
-  if(at().portal)add('◈ Enter '+g[at().portal.world].name,activate,'portal');
+  if(at().portal){if(world==='fortress'&&id==='bank_gate'){add('◈ Classic Gringotts',()=>activate('classic'),'portal');add('◈ New Gringotts',()=>activate('flagship'),'portal');}else add('◈ Enter '+g[at().portal.world].name,()=>activate(),'portal');}
   if(at().interact)add('✧ '+({'directory':'Branch directory','contract':'Sign guest contract','ledger':'View mock ledger','proton':'Proton services','calendar':'Open wall calendar','vault':'Inspect vault doors','privacy':'Privacy charter'}[at().interact]||'Inspect'),()=>root.WebspaceBankDesk?.open(at().interact),'screen');
   if(world==='fortress'&&id==='hall')add('▣ VNN screen',()=>notify('VNN uses the WebGL Screen Kit in GPU mode'),'screen');
-  $('portalAction').classList.toggle('visible',Boolean(at().portal));
+  $('portalAction').classList.toggle('visible',Boolean(at().portal));if(at().portal)$('portalAction').textContent=world==='fortress'&&id==='bank_gate'?'◈ Enter new Gringotts':'◈ Enter '+g[at().portal.world].name;
   if(drawer)showDrawer(drawer);
  }
  function relative(p){const dx=p[0]-pos[0],dy=p[1]-pos[1],dz=p[2]-pos[2],r=dx*Math.cos(yaw)-dz*Math.sin(yaw),f=-dx*Math.sin(yaw)-dz*Math.cos(yaw);
@@ -100,7 +100,7 @@ function launch(){
   for(let z=-86;z<=33;z+=10){for(const side of [-1,1]){box(side*14.5,0,z,1.9,9,9.8,'#b58e5b','#c99c64');column(side*11.5,z,7.5,'#dbb77d')}arch(z,24,7.6,'#dec293')}
   for(let z=-82;z<=30;z+=12)for(const x of [-8,8])ellipse([x,6.7,z],.19,.29,'#f5c377',6);
   box(0,.1,8.4,8,1,4.5,'#b78d58','#e0ba75');box(0,1,9.3,4.2,4.3,1.0,'#543954','#d8aa5d');text3('ROYAL COURT',[0,7,11],1.0,'#e8c57e');
-  text3('TO GRINGOTTS',[0,8,28],1.0,'#f4d99d');portal(0,38);portal(0,-84);
+  text3('CLASSIC GRINGOTTS',[-4.7,8.35,37.6],.47,'#f4d99d');text3('NEW GRINGOTTS',[4.7,8.35,37.6],.47,'#f4d99d');portal(-4.7,38);portal(4.7,38);portal(0,-84);
   for(let z=12;z<38;z+=5)for(const x of [-8,8])ellipse([x,4,z],.18,.21,'#f6c767',3);
  }
  function drawGarden(){floor(10,-80,80,70,'#23382d');
@@ -126,6 +126,7 @@ function launch(){
   if(!anim){for(const link of at().links){const n=g[world].nodes[link],p=relative([n.p[0],2.8,n.p[2]]);if(!p||p.x<14||p.x>w-14||p.y<60||p.y>h-130)continue;
    markers.push({x:p.x,y:p.y,link});over.beginPath();over.arc(p.x,p.y,15,0,TAU);over.fillStyle='#22393dbb';over.fill();over.strokeStyle='#efd59c';over.lineWidth=2;over.stroke();over.fillStyle='#fae6b7';over.textAlign='center';over.font='bold 19px system-ui';over.fillText('↑',p.x,p.y+7);
   }}
+  if(!anim&&world==='fortress'&&id==='bank_gate'){for(const [edition,x,label] of [['classic',-4.7,'CLASSIC'],['flagship',4.7,'NEW']]){const p=relative([x,3.7,38]);if(!p||p.x<14||p.x>w-14||p.y<40||p.y>h-40)continue;markers.push({x:p.x,y:p.y,edition});over.beginPath();over.arc(p.x,p.y,21,0,TAU);over.fillStyle='#38215c';over.fill();over.strokeStyle='#d9b9ff';over.stroke();over.fillStyle='#fff0d0';over.textAlign='center';over.font='bold 18px system-ui';over.fillText('◈',p.x,p.y+6);over.font='12px system-ui';over.fillText(label,p.x,p.y+35);}}
   over.fillStyle='#fbf2dbb3';over.textAlign='center';over.font='18px Georgia';over.fillText('✧',w/2,h/2);
  }
  function showDrawer(which){drawer=which;const d=$('drawer');d.classList.add('open');
@@ -142,7 +143,7 @@ function launch(){
  $('export').onclick=()=>{const blob=new Blob([JSON.stringify({history,renderer:'Canvas2D',exportedAt:new Date().toISOString()},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='webspace-journey.json';a.click();URL.revokeObjectURL(a.href)};
  canvas.addEventListener('pointerdown',e=>{pointer={x:e.clientX,y:e.clientY,originX:e.clientX,originY:e.clientY,moved:false};canvas.setPointerCapture(e.pointerId)});
  canvas.addEventListener('pointermove',e=>{if(!pointer)return;const dx=e.clientX-pointer.x,dy=e.clientY-pointer.y;pointer.moved||=(Math.hypot(e.clientX-pointer.originX,e.clientY-pointer.originY)>7);if(pointer.moved){yaw+=dx*.005;pitch=clamp(pitch-dy*.004,-.7,1.1)}pointer.x=e.clientX;pointer.y=e.clientY});
- canvas.addEventListener('pointerup',e=>{if(pointer&&!pointer.moved){const rect=canvas.getBoundingClientRect(),x=e.clientX-rect.left,y=e.clientY-rect.top;for(const m of markers)if(Math.hypot(m.x-x,m.y-y)<25){step(m.link);break}}pointer=null});
+ canvas.addEventListener('pointerup',e=>{if(pointer&&!pointer.moved){const rect=canvas.getBoundingClientRect(),x=e.clientX-rect.left,y=e.clientY-rect.top;for(const m of markers)if(Math.hypot(m.x-x,m.y-y)<25){if(m.edition)activate(m.edition);else step(m.link);break}}pointer=null});
  root.addEventListener('keydown',e=>{if(root.WebspaceBankDesk?.isOpen?.())return;if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName))return;
   if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))e.preventDefault();
   if(e.key==='ArrowLeft')yaw+=Math.PI/8;else if(e.key==='ArrowRight')yaw-=Math.PI/8;
