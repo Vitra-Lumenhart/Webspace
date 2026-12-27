@@ -17,7 +17,7 @@ function canvasFor(image){const c=document.createElement('canvas');c.width=image
 async function imageFrom(url){const img=new Image();img.crossOrigin='anonymous';img.src=url;await img.decode();return img;}
 export async function gradedCanvas(key){
  const spec=MATERIALS[key];let image,last;const local=new URL('./textures/'+spec.source+'_diff_2k.jpg',import.meta.url).href;
- for(const url of [local,...sourceURLs(key)]){try{image=await imageFrom(url);break}catch(e){last=e}}
+ for(const url of sourceURLs(key)){try{image=await imageFrom(url);break}catch(e){last=e}}
  if(!image)throw last||new Error('Missing '+key);
  const [c,ctx]=canvasFor(image),data=ctx.getImageData(0,0,c.width,c.height),p=data.data;let avg=0;
  for(let i=0;i<p.length;i+=4)avg+=.2126*p[i]+.7152*p[i+1]+.0722*p[i+2];avg/=p.length/4;

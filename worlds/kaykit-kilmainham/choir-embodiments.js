@@ -32,7 +32,9 @@ export function mountChoir(scene,loader,choir,nodes,report=()=>{}){
    const side=index%2===0?-1:1,rank=Math.floor(index/2),offset=node==='hearing'?3.0+rank%2*1.35:4.1+rank%2*1.35,z=nodes[node].z+(node==='hearing'?1.3:-.8)+(Math.floor(rank/2)*2.0)+(rank%2)*1.15;
    if(desired.get(a.id)!==form){desired.set(a.id,form);request(a,form);}
    const o=objects.get(a.id);if(!o){if(!pending.has(a.id)&&models.has(form))continue;else continue;}if(o.userData.form!==form&&!pending.has(a.id))request(a,form);
-   const target=new THREE.Vector3(side*offset,0,z);if(!o.userData.placed){o.position.copy(target);o.userData.placed=true;}else o.position.lerp(target,1-Math.exp(-2.4*dt));o.rotation.y=(side===1?-Math.PI/2:Math.PI/2)+(index%3-1)*.24;
+   const target=new THREE.Vector3(side*offset,0,z);const stops={vale:[-2.45,14.7],mara:[-2.6,7],pike:[2.5,7.4],aidan:[2.45,-1.5],ivo:[-1.6,-26.35]};
+   if(stops[a.id]){const [x,z]=stops[a.id];target.set(x,0,z)}
+   if(!o.userData.placed){o.position.copy(target);o.userData.placed=true;}else o.position.lerp(target,1-Math.exp(-2.4*dt));o.rotation.y=(side===1?-Math.PI/2:Math.PI/2)+(index%3-1)*.24;
   }}
  return {sync,objects};
 }

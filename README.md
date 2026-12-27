@@ -603,3 +603,10 @@ A roadmap entry is **not permission** to change the scope of another world. Each
 **Invariant impact:** Laboratory only; existing player mechanics unchanged. Canonical entry corrected; Choir CI uses full history.
 **Evidence:** [Specification](worlds/kaykit-kilmainham/DYNAMICS_R001.md), [manifest](worlds/kaykit-kilmainham/reference-manifest.json), [successful initial run](https://github.com/Vitra-Lumenhart/Webspace/actions/runs/46418497687), [settled captures](https://github.com/Vitra-Lumenhart/Webspace/actions/runs/46418805238).
 <!-- /WEBSPACE-LEDGER -->
+
+
+## Kilmainham R018 • The Ninth Bell (27 December 2026)
+
+Open worlds/kaykit-kilmainham/index.html over HTTP. Pause at Intake for Finch and Vale. Drag to turn, use compass markers to walk and select local testimony at the Crossing and Chapel. Sky & sound offers a five-second storm preview. Read aloud uses the browser voice when available. The illustrated reading preserves the four decisions without WebGL. The dialogue is an authored sequence per arrival, independent of the existing Choir. It does not simulate the whole Door Rounds population.
+
+Source branch kilmainham-dynamics also contains worlds/elisium. The delivery mirror retains /Elisium/ and adds /Elisium/Kilmainham/. Archive archive/kilmainham-r018 retains the previous tree. For future releases copy only the runtime files listed in release-kilmainham.txt to Kilmainham/ on Elisium main, preview locally and push once. Keep private labs and photos out of the mirror.
