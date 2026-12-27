@@ -6,6 +6,7 @@ on:
     paths:
       - index.html
       - worlds/**
+      - labs/zinnia-r001/**
       - assets/**
       - shared/**
       - TECH_MANUAL.html
@@ -42,6 +43,10 @@ jobs:
         run: |
           mkdir -p _site
           cp -a index.html worlds assets shared TECH_MANUAL.html README.md WORLD_MANIFEST.json VERSION.json _site/
+          mkdir -p _site/labs
+          cp -a labs/zinnia-r001 _site/labs/
+          rm -rf _site/worlds/kaykit-kilmainham/references _site/worlds/kaykit-kilmainham/baseline
+          node tools/check-atlas.mjs
           if [ -f webspace_standalone_preview.html ]; then cp webspace_standalone_preview.html _site/; fi
           echo 'The Kilns entry: /Webspace/worlds/elisium/kilns/index.html'
       - name: Upload public static artifact

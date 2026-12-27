@@ -1,19 +1,13 @@
-# Webspace v4 publication status
+# Source snapshot · R0037 · 2026-12-27
 
-Publication date: 2026-11-09
+Webspace main is the editing location. The launcher is index.html. This revision changes source only. Historical mirror addresses and the older FILE_CHECKSUMS.json and standalone preview describe earlier snapshots.
 
-## Repository state
+| Source | Imported scope |
+| --- | --- |
+| [Webspace before consolidation](https://github.com/Vitra-Lumenhart/Webspace/tree/662accae938081c416ee657dac1b70cf06695e23) | Chuzhoy, Witch’s Hole, Fortress, Market TC-R0012, Belowroads DW-R0006, Kilns, Zinnia and the existing library |
+| [kilmainham-dynamics](https://github.com/Vitra-Lumenhart/Webspace/tree/3f9a9aedb0a1ac2ba981706cac7dc0fb40546569) | Kilmainham R018 runtime, tests and reference material plus release list |
+| [gringotts/anatomy-of-a-secret](https://github.com/Vitra-Lumenhart/Webspace/tree/5a3225be50d36678e4a3c2781641f37b4cded46b) | Gringotts GRG-R0009 including legacy bank and shared navigation runtime |
+| [feature/elisium-concordance-court-r0021](https://github.com/Vitra-Lumenhart/Webspace/tree/c1df8bc4030aeb629abb597468ac13eab0852e79) | Elisium R0021 with Court, Lens, related docs and tests |
+| [Elisium root](https://github.com/Vitra-Lumenhart/Elisium/tree/c9f01eb9e7b491a8a15a90714d053c30d4c92cf4) | Original game, assets, license, tests and historical docs in worlds/elisium-original |
 
-The complete unified **editable source tree** for five separately built Webspaces is committed, including the individual Chuzhoy, Gerudo Fortress, Gringotts, Witch's Hole, and Elisium launch pages, renderer modules, curated asset manifests, cathedral Rev06 CAD and GLBs, and twenty-four generated Kilns GLB proxy models.
-
-The public root `index.html` is the independently browser-tested one-file five-world federation preview, intentionally replacing the smaller root source entrypoint. The complete unbundled root entrypoint is retained as `source/root-index.html`. The original single-file preview also appears as `webspace_standalone_preview.html`.
-
-The full predecessor source archive is under `history/version_0003.zip`. The full v4 source ZIP snapshot is also supplied as a numbered downloadable artifact in the ChatGPT Webspace project conversation. Git's immutable v4 commit records the source tree. The v4 ZIP itself was **not** added to this repository due the GitHub connector's large-binary transfer limit.
-
-## Deliberate limitations
-
-- The actual Poly Haven artist model binaries were not accessible or imported; the 24 `assets/kilns/proxy/H01.glb` ... `H24.glb` are newly generated low-poly original placeholders. Provenance and optional acquisition helper are in `assets/kilns/`.
-- Elisium's v4.6 compact self-contained runnable engine is included as `worlds/elisium/elisium_native.html`; its separately indexed v4.6 8.3 MB *complete source ZIP* was not materializable and is not claimed to be present.
-- Gringotts currency, credentials, Proton interfaces and storage are fictional front-end prototypes; real user data must never be entered in them.
-- For a public GitHub Pages URL the repository administrator may need to enable Pages publishing from `main` and `/(root)`. Source publication and Pages activation are distinct.
-- `FILE_CHECKSUMS.json` verifies the standalone release ZIP source snapshot; the published root `index.html` is intentionally the self-contained bundle variant.
+This is a selective import. Historical root documentation in the original game refers to its prior repository. Hosting automation, older review mirrors and development branch workflows stay at their sources. The source branches remain independent. Apply future work to main or branches based on this revision.

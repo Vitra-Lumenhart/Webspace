@@ -1,7 +1,7 @@
 {
   "schema": "webspace/federation/1.1",
-  "release_integer": 8,
-  "source_lineage": "Chuzhoy 6.2.8 (rollback 6.2.5.1) + legacy v3 Gerudo/Gringotts + Witch v2 + Elisium v4.6 + Elisium v8 sovereign sky / Kilns SGM accepted R0014",
+  "release_integer": 9,
+  "source_lineage": "Chuzhoy 6.2.8 (rollback 6.2.5.1) + legacy v3 Gerudo/Gringotts + Witch v2 + Elisium v4.6 + Elisium v8 sovereign sky / Kilns SGM accepted R0014 + GRG-R0009, R0021 Court, Kilmainham R018 and original Elisium",
   "worlds": [
     {
       "id": "chuzhoy",
@@ -25,16 +25,16 @@
       "id": "fortress",
       "name": "Gerudo Fortress",
       "entry": "worlds/fortress/index.html",
-      "version": "Gringotts-era v3",
+      "version": "Gerudo v3 with twin bank doors",
       "engine": "Chuzhoy legacy WebGL2/Canvas fallback",
       "arrival_tag": "fortress-gate"
     },
     {
       "id": "gringotts",
-      "name": "Gringotts Gerudo Branch",
+      "name": "Gringotts · House of Honest Measures",
       "entry": "worlds/gringotts/index.html?ws_v=1&ws_entry=gringotts-gerudo",
-      "version": "Gringotts-era v3",
-      "engine": "Chuzhoy legacy WebGL2/Canvas fallback",
+      "version": "GRG-R0009",
+      "engine": "House of Honest Measures and Hester folio",
       "arrival_tag": "gringotts-gerudo"
     },
     {
@@ -49,7 +49,7 @@
       "id": "elisium",
       "name": "Elisium · Living Concordance",
       "entry": "worlds/elisium/index.html",
-      "version": "4.6 native engine + accepted v8 sky atlas",
+      "version": "4.6 native + v8 sky + R0021 Concordance Court",
       "engine": "Independent Elisium WebGL2/Canvas compatible",
       "arrival_tag": "elisium-first-footfall",
       "sky_atlas": {
@@ -130,6 +130,32 @@
       ],
       "external_comparison": "gringotts",
       "portal_integration": "reserved, not actual Belowroads connection"
+    },
+    {
+      "id": "gringotts-classic",
+      "name": "Classic Gringotts",
+      "entry": "worlds/gringotts/legacy.html?ws_v=1&ws_entry=gringotts-gerudo",
+      "version": "Gringotts-era v3",
+      "engine": "Chuzhoy legacy WebGL2/Canvas fallback",
+      "arrival_tag": "gringotts-gerudo"
+    },
+    {
+      "id": "belowroads",
+      "name": "The Sixth Footfall",
+      "entry": "worlds/belowroads/index.html",
+      "version": "DW-R0006"
+    },
+    {
+      "id": "kilmainham",
+      "name": "Kilmainham · The Ninth Bell",
+      "entry": "worlds/kaykit-kilmainham/index.html",
+      "version": "R018"
+    },
+    {
+      "id": "elisium-original",
+      "name": "Elisium · The Names We Give",
+      "entry": "worlds/elisium-original/index.html",
+      "version": "0.2 + Writer’s Lantern"
     }
   ],
   "portal_contract": {
@@ -187,10 +213,18 @@
       }
     }
   ],
-  "release_note": "Webspace v8 canonical source accepted: Elisium 4.6 retained with 12 schematic sky signs, Ahura Mazda/Tir references, 7 points, 64 readers, Kilns nested H-object pairs, and quiet-circle exit. Hosting separately verified.",
+  "release_note": "R0037 • source consolidation. Publication is independent.",
   "thousand_release": {
     "revision": "R0036",
     "date": "2026-11-26",
     "source_lineage": "TC-R0012 corrective pass; R0035 preserved"
-  }
+  },
+  "labs": [
+    {
+      "id": "zinnia",
+      "name": "Zinnia",
+      "entry": "labs/zinnia-r001/index.html",
+      "version": "R001"
+    }
+  ]
 }

@@ -1,18 +1,41 @@
-# Webspace · six world addresses and one nested indoor world under one root
+# Webspace · World atlas
+
+Open [the launcher](index.html) from an HTTP server. Chuzhoy is the default. Scroll the world bar horizontally to reach every entry. The atlas offers direct access independently of in-world travel. The Market also accepts `?world=market`.
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Visit http://127.0.0.1:8000/ in a browser. GitHub file links below open source when viewed on GitHub.
+
+| Full screen | Launcher key |
+| --- | --- |
+| [Chuzhoy](worlds/chuzhoy/index.html) | [chuzhoy](index.html?world=chuzhoy) |
+| [Market · The Thousand Chances](worlds/thousand-chances/index.html?ws_v=1&ws_entry=thousand-last-lantern) | [thousand-chances](index.html?world=thousand-chances) |
+| [Witch’s Hole](worlds/witchs-hole/index.html) | [witchs-hole](index.html?world=witchs-hole) |
+| [Gerudo Fortress](worlds/fortress/index.html) | [fortress](index.html?world=fortress) |
+| [Gringotts](worlds/gringotts/index.html?ws_v=1&ws_entry=gringotts-gerudo) | [gringotts](index.html?world=gringotts) |
+| [Classic Bank](worlds/gringotts/legacy.html?ws_v=1&ws_entry=gringotts-gerudo) | [gringotts-classic](index.html?world=gringotts-classic) |
+| [Belowroads](worlds/belowroads/index.html) | [belowroads](index.html?world=belowroads) |
+| [Kilmainham](worlds/kaykit-kilmainham/index.html) | [kilmainham](index.html?world=kilmainham) |
+| [Elisium](worlds/elisium/index.html) | [elisium](index.html?world=elisium) |
+| [The Kilns](worlds/elisium/kilns/index.html) | [kilns](index.html?world=kilns) |
+| [Original Elisium](worlds/elisium-original/index.html) | [elisium-original](index.html?world=elisium-original) |
+| [Zinnia · Lab](labs/zinnia-r001/index.html) | [zinnia](index.html?world=zinnia) |
+| [Purgatorio · Reserved](worlds/purgatorio/index.html) | [purgatorio](index.html?world=purgatorio) |
+
+## Connections
+
+- The northern threshold links Chuzhoy and Gerudo Fortress. The two doors behind the throne lead to separate bank editions.
+- Three knocks at the Garden’s Abandoned Well open Witch’s Hole. The Underroot Siphon into Belowroads and onward travel to the Market remain design work.
+- The Kilns belongs to Living Concordance. Original Elisium preserves The Names We Give and Writer’s Lantern as a separate game. Kilmainham has its own arrival.
+- Zinnia is a lab exhibit. Purgatorio reserves an address.
+
+[Source history and release boundaries](PUBLICATION_STATUS.md) · [Publishing](GITHUB_PUBLISHING.md) · [Technical manual](TECH_MANUAL.html)
 
 > **Revision covenant for human and AI collaborators:** Before changing a release, archive the entire old codebase under the next integer revision. In EVERY revision update `README.md` (player experience) and `TECH_MANUAL.html` (developer architecture and tests); preserve timeless active filenames and provide a full-screen HTML preview.
 
-## Start here — play the worlds or inspect their code
-
-**Play the complete Webspace in a browser:** [Enter all Webspace worlds](https://vitra-lumenhart.github.io/Elisium/webspace/index.html).
-
-**Browse and edit the complete codebase:** [Vitra-Lumenhart/Webspace · Code / main](https://github.com/Vitra-Lumenhart/Webspace/tree/main) · [World source folders](worlds/) · [Developer manual](TECH_MANUAL.html).
-
-The public game currently uses a **static publishing mirror inside the older Elisium repository**, because its GitHub Pages service is already active. **Webspace is the only canonical source repository.** Changes are developed here, reviewed, documented and intentionally mirrored for browser play. The independent [older Elisium repository](https://github.com/Vitra-Lumenhart/Elisium) is still a hosting dependency, not an extra authoritative Webspace world. Its own Pages URL must be preserved until publishing is migrated. Do not confuse GitHub's **Releases** (downloadable archives) or **Projects** (task boards) with the editable code in the **Code** tab.
-
-The public world menu exposes Garden of Chuzhoy, Gerudo Fortress, Gringotts Gerudo Branch, Witch's Hole, Elisium · Living Concordance, the nested Kilns and the **reserved, non-playable** Labyrinth of Purgatorio. [Individual public source and playable routes](GITHUB_PUBLISHING.md) are deliberately distinct.
-
----
+## Historical release notes
 
 ## Version 7 · November 11, 2026 — A House You May Enter
 
@@ -484,4 +507,14 @@ TC-R0011: first integrated TC-D05 field revision. 2264 road cells, 184 supported
 ### R0036 — TC-R0012: Corrective field pass
 TC-R0012: corrective field pass. Periodic operating-cost receipts replenish circulation without minting; bounded NPC claim admission; deterministic tick-hash personal opportunities and initial cooldown; pause field during personal decisions; stricter save validation and input guards; CPU material-specific grain. 2290 field checks, 408 receipts and 17 NPC disputes; 27 extra checks over 14400 ticks, 2244 receipts, 10100 chips conserved, no stranded NPC claims. Hosted IndexedDB test blocked by Chromium administrator policy. Full-width navigation, true bank service and naturalistic choreography remain deferred. No geometry or new art changes.
 [Hardening evidence](worlds/thousand-chances/evidence/hardening-results.json) · [Source archive](https://drive.google.com/file/d/1VPpoNO_636DtE1Ojbv_ABeUWz0DxFtdt/view).
+<!-- /WEBSPACE-LEDGER -->
+
+<!-- WEBSPACE-LEDGER id="R0037" date="2026-12-27" -->
+### R0037 — World atlas and source consolidation
+
+**Backwards:** Parent 662accae938081c416ee657dac1b70cf06695e23 preserves the previous launcher. Original Elisium and Classic Gringotts remain separately accessible.
+**Forwards:** Validate the full route graph in a hosted browser and publish reviewed static files.
+**Not yet:** No new geographical crossings or Pages rollout.
+**Invariant impact:** Chuzhoy stays first. Kilns stays nested. Launcher choices send public route names only.
+**Evidence:** [Import record](PUBLICATION_STATUS.md) and [atlas check](tools/check-atlas.mjs).
 <!-- /WEBSPACE-LEDGER -->

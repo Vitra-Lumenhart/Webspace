@@ -1,0 +1,85 @@
+{
+  "version": "KD-R001",
+  "baseline": "2dd2959749d897d5c1e90ba0c21b24cdd48d6e40",
+  "coordinateSystem": "Three.js world metres; +Y up; hall extends toward -Z",
+  "resolution": [
+    960,
+    720
+  ],
+  "cameraCalibration": "Initial geometric estimates; immutable IDs, pose revisions must be recorded; no claimed photo registration",
+  "references": [
+    {
+      "id": "KD-A01",
+      "name": "The Skylight",
+      "author": "Chester.santos",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kilmainham_Gaol_Prison_-_stairs.JPG",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Kilmainham_Gaol_Prison_-_stairs.JPG",
+      "sha1": "5c3fdbf86c2246c48b8c4f2bbab6c4bf47412794",
+      "position": [
+        0,
+        1.7,
+        4.8
+      ],
+      "target": [
+        0,
+        10,
+        -9
+      ],
+      "fov": 65,
+      "weather": "day",
+      "seconds": 0,
+      "aim": "axial stair and luminous vault"
+    },
+    {
+      "id": "KD-B01",
+      "name": "The Iron Theatre",
+      "author": "Adam Jones",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Detail_of_Interior_of_Kilmainham_Gaol_-_Kilmainham_-_Dublin_-_Ireland_-_03_(29643505658).jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Detail_of_Interior_of_Kilmainham_Gaol_-_Kilmainham_-_Dublin_-_Ireland_-_03_%2829643505658%29.jpg",
+      "sha1": "5f7ebaac66612497b50a1efb934317996ec448a9",
+      "position": [
+        -4.7,
+        1.7,
+        -13
+      ],
+      "target": [
+        4,
+        10,
+        -20
+      ],
+      "fov": 65,
+      "weather": "day",
+      "seconds": 25,
+      "aim": "oblique vault, dark iron against bright masonry; actual spiral stair differs"
+    },
+    {
+      "id": "KD-C01",
+      "name": "The Night Watch",
+      "author": "Sean Munson",
+      "license": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kilmainham_Jail.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kilmainham_Jail.jpg",
+      "position": [
+        0,
+        1.7,
+        18
+      ],
+      "target": [
+        0,
+        9,
+        -10
+      ],
+      "fov": 60,
+      "weather": "twilight",
+      "seconds": 0,
+      "aim": "axial wide hall, lamp pools and dark blue sky; twilight is not yet physical night"
+    }
+  ],
+  "supplemental": {
+    "source": "https://www.katekoenigphotography.com/my-irish-adventure/kilmainhamgaol",
+    "author": "Kate Koenig",
+    "rights": "link only; redistribution not verified"
+  }
+}
